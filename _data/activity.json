@@ -1,7 +1,117 @@
 {
-  "generated_at": "2026-12-03T15:07:24.957Z",
-  "x_since_id": "2128003217464430825",
+  "generated_at": "2026-12-04T13:27:01.704Z",
+  "x_since_id": "2128565709567640017",
   "items": [
+    {
+      "id": "github-22214730715",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-04T02:19:10.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6698 in",
+      "title": "PAACGE FOR STORE NOT DOWNLOADING",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6698#issuecomment-7398811158"
+    },
+    {
+      "id": "github-22213452597",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-04T02:02:31.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6698 in",
+      "title": "PAACGE FOR STORE NOT DOWNLOADING",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6698#issuecomment-7398508260"
+    },
+    {
+      "id": "x-2128565709567640017",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "Christianity without Judeo is not Christianity. Unpopular, but true.",
+      "url": "https://x.com/i/web/status/2128485986443174112",
+      "created_at": "2026-12-03T19:03:06.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2128548498647961788",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "BREAKING: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle call for transition to post-quantum cryptography.",
+      "url": "https://x.com/i/web/status/2128336711302480040",
+      "created_at": "2026-12-03T17:54:43.000Z",
+      "media": []
+    },
+    {
+      "id": "github-22160561852",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-03T17:02:10.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6697 in",
+      "title": "[BUG] Failed to fetch when packaging Silent Fantac for Microsoft Store",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6697#issuecomment-7385855350"
+    },
+    {
+      "id": "github-22160561626",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-03T17:02:10.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6698 in",
+      "title": "PAACGE FOR STORE NOT DOWNLOADING",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6698#issuecomment-7385855439"
+    },
+    {
+      "id": "github-22148084426",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-03T15:14:42.000Z",
+      "kind": "review",
+      "label": "Review",
+      "action": "Reviewed pull request #6694 in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/pull/6694#pullrequestreview-6172597512"
+    },
+    {
+      "id": "github-22147947482",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-03T15:13:26.000Z",
+      "kind": "review",
+      "label": "Review",
+      "action": "Reviewed pull request #6689 in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/pull/6689#pullrequestreview-6172597545"
+    },
+    {
+      "id": "github-22147906791",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-03T15:13:05.000Z",
+      "kind": "review",
+      "label": "Review",
+      "action": "Reviewed pull request #6673 in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/pull/6673#pullrequestreview-6172597534"
+    },
     {
       "id": "github-22064954662",
       "source": "github",
@@ -99,6 +209,30 @@
       "url": "https://github.com/pwa-builder/PWABuilder/compare/0f5bca45459d...26389277cdcf"
     },
     {
+      "id": "github-29058118676",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-02T15:26:49.000Z",
+      "kind": "push",
+      "label": "Pushed",
+      "action": "Pushed commits to main in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/compare/16e072ca60cf...0f5bca45459d"
+    },
+    {
+      "id": "github-29105133931",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-02T15:26:31.000Z",
+      "kind": "push",
+      "label": "Pushed",
+      "action": "Pushed commits to main in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/compare/b705b3d9df45...16e072ca60cf"
+    },
+    {
       "id": "github-28946871882",
       "source": "github",
       "context": "pwa-builder/PWABuilder",
@@ -133,6 +267,18 @@
       "action": "Reviewed pull request #6690 in",
       "title": null,
       "url": "https://github.com/pwa-builder/PWABuilder/pull/6690#pullrequestreview-6153801347"
+    },
+    {
+      "id": "github-29052329396",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-02T15:25:49.000Z",
+      "kind": "push",
+      "label": "Pushed",
+      "action": "Pushed commits to main in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/compare/d47dac530be7...bad0b7d34d0e"
     },
     {
       "id": "github-22018164104",
@@ -245,18 +391,6 @@
       "url": "https://github.com/pwa-builder/PWABuilder/compare/bbaa38cacc10...235eef9486eb"
     },
     {
-      "id": "github-21934024919",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-01T23:33:13.000Z",
-      "kind": "pull-request",
-      "label": "Pull request",
-      "action": "Merged pull request #6687 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6687"
-    },
-    {
       "id": "github-28936843552",
       "source": "github",
       "context": "pwa-builder/PWABuilder",
@@ -269,30 +403,6 @@
       "url": "https://github.com/pwa-builder/PWABuilder/compare/841b3cf32798...e49768cc6489"
     },
     {
-      "id": "github-21932547905",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-01T23:16:54.000Z",
-      "kind": "issue",
-      "label": "Issue",
-      "action": "Closed issue #6563 in",
-      "title": "Error creating Google Play package",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6563"
-    },
-    {
-      "id": "github-21932546155",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-01T23:16:50.000Z",
-      "kind": "pull-request",
-      "label": "Pull request",
-      "action": "Merged pull request #6564 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6564"
-    },
-    {
       "id": "github-28936686568",
       "source": "github",
       "context": "pwa-builder/PWABuilder",
@@ -303,90 +413,6 @@
       "action": "Pushed commits to user/judahgabriel/fix-modern-manifest-colors in",
       "title": null,
       "url": "https://github.com/pwa-builder/PWABuilder/compare/2c0aa218c565...859f8e1986de"
-    },
-    {
-      "id": "github-21932503169",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-01T23:16:24.000Z",
-      "kind": "issue",
-      "label": "Issue",
-      "action": "Closed issue #3558 in",
-      "title": "[DOCS] Clarify light/dark theme icon support",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/3558"
-    },
-    {
-      "id": "github-21932441868",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-01T23:15:44.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6630 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6630#pullrequestreview-6141947376"
-    },
-    {
-      "id": "github-21932332298",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-01T23:14:32.000Z",
-      "kind": "issue",
-      "label": "Issue",
-      "action": "Closed issue #4255 in",
-      "title": "[DOCS]: In scan mode narrator focus is landing multiple times on the list present under ‘Packaging’ heading.",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/4255"
-    },
-    {
-      "id": "github-21932087612",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-01T23:11:51.000Z",
-      "kind": "pull-request",
-      "label": "Pull request",
-      "action": "Opened pull request #6687 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6687"
-    },
-    {
-      "id": "github-21931393031",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-01T23:04:07.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6681 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6681#pullrequestreview-6141803278"
-    },
-    {
-      "id": "github-21921774742",
-      "source": "github",
-      "context": "JudahGabriel/Chavah",
-      "context_url": "https://github.com/JudahGabriel/Chavah",
-      "created_at": "2026-12-01T21:27:20.000Z",
-      "kind": "issue",
-      "label": "Issue",
-      "action": "Opened issue #155 in",
-      "title": "Casting support",
-      "url": "https://github.com/JudahGabriel/Chavah/issues/155"
-    },
-    {
-      "id": "github-21903967823",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-01T18:42:42.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on issue #6667 in",
-      "title": "PWA manifest error",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6667#issuecomment-7321395365"
     },
     {
       "id": "x-2127807836998787305",
@@ -782,50 +808,6 @@
       "url": "https://x.com/i/web/status/2122404338702422284",
       "created_at": "2026-11-16T22:05:28.000Z",
       "media": []
-    },
-    {
-      "id": "x-2122239777672192136",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Post",
-      "action": "Posted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Gotta love it https://t.co/nu7ZOva3sX",
-      "url": "https://x.com/judahgabriel/status/2122239777672192136",
-      "created_at": "2026-11-16T08:06:06.000Z",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HXO10_RboAEAX62.png",
-          "alt_text": "",
-          "width": 594,
-          "height": 393,
-          "video": false
-        }
-      ]
-    },
-    {
-      "id": "x-2121774346012443013",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Congratulations to an incredible team at SpaceX!!! https://t.co/phiZ0amQyp",
-      "url": "https://x.com/i/web/status/2121726288968720709",
-      "created_at": "2026-11-15T01:16:39.000Z",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://pbs.twimg.com/amplify_video_thumb/2121715092903596032/img/RamESGt4tVwjBYVb.jpg",
-          "alt_text": "",
-          "width": 3840,
-          "height": 2160,
-          "video": true
-        }
-      ]
     },
     {
       "id": "kineti-https://blog.judahgabriel.com/2026/11/many-christian-beliefs-about-jesus.html",
