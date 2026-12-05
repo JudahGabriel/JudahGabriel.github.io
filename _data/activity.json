@@ -1,7 +1,188 @@
 {
-  "generated_at": "2026-12-04T13:27:01.704Z",
-  "x_since_id": "2128565709567640017",
+  "generated_at": "2026-12-05T07:57:00.567Z",
+  "x_since_id": "2128980113144553745",
   "items": [
+    {
+      "id": "x-2128980113144553745",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "aged well https://t.co/ylOBP3ucay",
+      "url": "https://x.com/i/web/status/2128894133796261924",
+      "created_at": "2026-12-04T22:29:48.000Z",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYtZ6hIWsAApj2f.png",
+          "alt_text": "",
+          "width": 1043,
+          "height": 589,
+          "video": false
+        }
+      ]
+    },
+    {
+      "id": "x-2128976190627316034",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "Did you know that Christians also celebrate the Maccabees? “The Wisdom of God’s own seven pillars are ye all, a seven-branched lamp that shineth with the Light Divine, ye Great Martyrs that were before the Martyrs, O all-wise Maccabees, with them pray ye the God of all that we who now sing your praises may be saved.” This hymn is sung not in synagogues, but in Orthodox Christian churches around the world. The Church venerates as saints Jews who gave their lives rather than abandon their faith. Few things illustrate more beautifully the profound Jewish roots of Christianity. Happy Hanukkah to all my Jewish friends! 🕎",
+      "url": "https://x.com/i/web/status/2128958819514401263",
+      "created_at": "2026-12-04T22:14:12.000Z",
+      "media": []
+    },
+    {
+      "id": "kineti-https://blog.judahgabriel.com/2026/12/some-thoughts-on-wokeness-babylon-and.html",
+      "source": "kineti",
+      "kind": "blog",
+      "label": "Blog post",
+      "action": "New post on",
+      "context": "Kineti L'Tziyon",
+      "context_url": "https://blog.judahgabriel.com/",
+      "title": "Some Thoughts on Wokeness, Babylon and the True Meaning of Hanukkah, by Aaron Hecht",
+      "url": "https://blog.judahgabriel.com/2026/12/some-thoughts-on-wokeness-babylon-and.html",
+      "created_at": "2026-12-04T21:22:51.000Z"
+    },
+    {
+      "id": "x-2128951614170120550",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "So close to Hebrew any Hebrew-speaker can understand it. That’s how close early Christianity is to Judaism. https://t.co/9xybMEspNz",
+      "url": "https://x.com/i/web/status/2128692007908622655",
+      "created_at": "2026-12-04T20:36:33.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2128950507633020995",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "My newest article for The Christian Post https://t.co/BOtZMkifrl",
+      "url": "https://x.com/i/web/status/2127859889028690198",
+      "created_at": "2026-12-04T20:32:09.000Z",
+      "media": []
+    },
+    {
+      "id": "github-22310867046",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-04T20:04:02.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6704 in",
+      "title": "Error creating Google Play package",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6704#issuecomment-7422779090"
+    },
+    {
+      "id": "x-2128930683943039294",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "Jesus attended Jerusalem for the celebration of Hanukkah (feast of Dedication) in John 10:22-23 If Jesus had any issue with it we don't see it in the text. It is implied that he celebrated it given that he was not usually in Jerusalem but regularly travelled there for feasts. The text of John's Gospel implies that the feast is the occasion for Jesus showing up in Jerusalem (as it would have been for many Jews that day). One could be concerned that the Jews were celebrating a day not expressly commanded in the OT but that is not new and not something inherently wrong. Several events happen in the OT for which later Jews would have some kind of commemoration, with no hint of condemnation in the text of Scripture. If a Jew believes in Jesus they do not need to stop celebrating Hannukah. The New Testament is consistent on this sort of thing.",
+      "url": "https://x.com/i/web/status/2128929871598596184",
+      "created_at": "2026-12-04T19:13:23.000Z",
+      "media": []
+    },
+    {
+      "id": "github-22304561284",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-04T19:00:32.000Z",
+      "kind": "issue",
+      "label": "Issue",
+      "action": "Closed issue #6705 in",
+      "title": "3 abs",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6705"
+    },
+    {
+      "id": "x-2128919320373936492",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Post",
+      "action": "Posted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "With my youngest, I stopped correcting her. I miss all the silly mispronunciations. They'll get it without my help anyways. https://t.co/1wWlO2sdk1",
+      "url": "https://x.com/judahgabriel/status/2128919320373936492",
+      "created_at": "2026-12-04T18:28:14.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2128915809221394637",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "https://t.co/MZz1jHRoe5 https://t.co/KdrFFRYmQu",
+      "url": "https://x.com/i/web/status/2128556050228056546",
+      "created_at": "2026-12-04T18:14:16.000Z",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2128555977909628928/img/Avt26UVoMqyyjCw6.jpg",
+          "alt_text": "",
+          "width": 576,
+          "height": 1024,
+          "video": true
+        }
+      ]
+    },
+    {
+      "id": "github-22292595008",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-04T17:04:53.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6702 in",
+      "title": "[BUG]",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6702#issuecomment-7418398362"
+    },
+    {
+      "id": "github-22292594688",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-04T17:04:53.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6701 in",
+      "title": "[BUG]Error: Failed. Status code 500",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6701#issuecomment-7418398342"
+    },
+    {
+      "id": "github-22281862505",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-04T15:24:03.000Z",
+      "kind": "review",
+      "label": "Review",
+      "action": "Reviewed pull request #6703 in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/pull/6703#pullrequestreview-6191585827"
+    },
     {
       "id": "github-22214730715",
       "source": "github",
@@ -293,54 +474,6 @@
       "url": "https://github.com/pwa-builder/PWABuilder/pull/6639#pullrequestreview-6153801454"
     },
     {
-      "id": "github-22018143588",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-02T15:24:52.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6673 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6673#pullrequestreview-6153801383"
-    },
-    {
-      "id": "github-22018141459",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-02T15:24:51.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6688 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6688#pullrequestreview-6153801375"
-    },
-    {
-      "id": "github-22018141238",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-02T15:24:50.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6694 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6694#pullrequestreview-6153801381"
-    },
-    {
-      "id": "github-22018135025",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-02T15:24:45.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6685 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6685#pullrequestreview-6153801350"
-    },
-    {
       "id": "x-2128003217464430825",
       "source": "x",
       "kind": "x",
@@ -365,18 +498,6 @@
       "url": "https://x.com/i/web/status/2127793471729840194",
       "created_at": "2026-12-02T05:47:37.000Z",
       "media": []
-    },
-    {
-      "id": "github-21936367007",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-02T00:00:18.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6691 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6691#pullrequestreview-6142396705"
     },
     {
       "id": "github-28994511333",
@@ -707,71 +828,6 @@
       "media": []
     },
     {
-      "id": "x-2125361286980726921",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "I'm a deeply religious Jew who wears a yarmulka, keeps kosher and prays 3 times a day towards Jerusalem. I live amongst other Orthodox Jews in NY and I work in a Hasidic Jewish community. And yet, every single day, @cenkuygur thinks more about Jews and Israel than I do. https://t.co/6w6eF1ScSO",
-      "url": "https://x.com/i/web/status/2125038601608020157",
-      "created_at": "2026-11-24T22:49:52.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2125336801095401526",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Post",
-      "action": "Posted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "\"It's Christmas! Jesus was a Palestinian!111\" A reminder that Jesus is not a prop to use for your modern political movement. Jesus was a Jew born in the Judean town of Bethlehem. \"But Bethlehem was given to the Palestinians in 1995!\" Yes, and this makes Jesus no more Palestinian than Sacagawea a US citizen.",
-      "url": "https://x.com/judahgabriel/status/2125336801095401526",
-      "created_at": "2026-11-24T21:12:34.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2125119987484643376",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "l’m gonna quote tweet this again because the world needs another browser, and Ladybird is a damn good answer. https://t.co/PodQYC4Xkg",
-      "url": "https://x.com/i/web/status/2125034128852791705",
-      "created_at": "2026-11-24T06:51:02.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2125112905712746720",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "I don't think they're conscious either, but reading Gemini Neon's code comments is an unreal experience. https://t.co/50ZQ2yRmBF https://t.co/qwIC5bzo5d",
-      "url": "https://x.com/i/web/status/2124974823306609076",
-      "created_at": "2026-11-24T06:22:54.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2124928586444591376",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "The return of the Jewish people to the Holy Land was prophesied. Yet it seemed so impossible for nearly 1900 years that many Bible teachers sought alternative readings of the prophecy. Then it happened. Today, over 2/3rds of the world profess to hate the Jews. That includes over 80% of Democrats and the growing membership of the Woke Right. This, too, was prophesied. And it's happening. The moral of the story is that those who claim they're being \"brave\" by speaking against the Jews or that it's somehow uncommon to do so are unfamiliar with both history and Bible prophecy. They think they're the cool ones when they're the most mediocre thinkers around.",
-      "url": "https://x.com/i/web/status/2124551266206613990",
-      "created_at": "2026-11-23T18:10:28.000Z",
-      "media": []
-    },
-    {
       "id": "kineti-https://blog.judahgabriel.com/2026/11/some-thoughts-on-prepping-for-disaster.html",
       "source": "kineti",
       "kind": "blog",
@@ -782,32 +838,6 @@
       "title": "Some Thoughts on Prepping for Disaster by Aaron Hecht",
       "url": "https://blog.judahgabriel.com/2026/11/some-thoughts-on-prepping-for-disaster.html",
       "created_at": "2026-11-19T22:09:37.000Z"
-    },
-    {
-      "id": "x-2122477606541066320",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "It's funny how many people seem to be fishing for someone else to tell them, \"You're screwed. Woe is you. Give up.\" when that is never true. There are always other options. https://t.co/CVZ0GNE8Bn",
-      "url": "https://x.com/i/web/status/2122467559433801748",
-      "created_at": "2026-11-16T23:51:09.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2122451008412655844",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "A couple of weeks ago, we had the pleasure of welcoming @JeremyDBoreing to Shirat David for Kabbalat Shabbat. I was deeply moved by his reflections in this interview. Jeremy - thank you for joining us. Thank you for sharing this. https://t.co/YyWwSZ8r5c",
-      "url": "https://x.com/i/web/status/2122404338702422284",
-      "created_at": "2026-11-16T22:05:28.000Z",
-      "media": []
     },
     {
       "id": "kineti-https://blog.judahgabriel.com/2026/11/many-christian-beliefs-about-jesus.html",
@@ -844,18 +874,6 @@
       "title": "Some Thoughts After Israel's Latest Election by Aaron Hecht",
       "url": "https://blog.judahgabriel.com/2026/10/some-thoughts-after-israels-latest.html",
       "created_at": "2026-10-30T11:17:13.000Z"
-    },
-    {
-      "id": "kineti-https://blog.judahgabriel.com/2026/10/some-thoughts-on-mans-best-friend-by.html",
-      "source": "kineti",
-      "kind": "blog",
-      "label": "Blog post",
-      "action": "New post on",
-      "context": "Kineti L'Tziyon",
-      "context_url": "https://blog.judahgabriel.com/",
-      "title": "Some Thoughts on Man's Best Friend by Aaron Hecht",
-      "url": "https://blog.judahgabriel.com/2026/10/some-thoughts-on-mans-best-friend-by.html",
-      "created_at": "2026-10-13T11:28:56.000Z"
     },
     {
       "id": "debuggerdotbreak-https://debuggerdotbreak.judahgabriel.com/2026/09/24/the-end-of-programming-by-hand/",
