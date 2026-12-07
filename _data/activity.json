@@ -1,7 +1,58 @@
 {
-  "generated_at": "2026-12-06T20:38:48.765Z",
-  "x_since_id": "2129133459704856649",
+  "generated_at": "2026-12-07T08:26:19.021Z",
+  "x_since_id": "2129833360755470606",
   "items": [
+    {
+      "id": "x-2129833360755470606",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "Tacitus, the Roman historian, refers to Jesus in his Annals, Book 15, chapter 44, written around AD 116. He writes, in a public-domain translation by Church and Brodribb: “Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus.” c. AD 115–120 +1 Tacitus goes on to explain that Christianity, although temporarily suppressed, emerged again in Judea and spread as far as Rome. This is particularly significant because Tacitus was a Roman senator and pagan historian who was openly hostile toward Christianity. His account provides non-Christian historical corroboration of several facts: Jesus was a historical person. He was executed under Pontius Pilate. His execution occurred during the reign of Emperor Tiberius. Christianity originated in Judea. Christians were already present in Rome by AD 64, when Nero persecuted them following the Great Fire of Rome. Tacitus does not identify the source",
+      "url": "https://x.com/i/web/status/2129659809280438542",
+      "created_at": "2026-12-07T07:00:18.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2129823697712386159",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "“Hellenist bemoans Maccabee victory; more at 11:00.” https://t.co/Eukaa5ltnl",
+      "url": "https://x.com/i/web/status/2129768447030460890",
+      "created_at": "2026-12-07T06:21:54.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2129804033649197200",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "More and more Christians are lighting Chanukah menorahs. More and more Christians are attending Passover Seders. More and more Christians are observing Shabbat. The rediscovery of the Jewish roots of the faith is growing. And the movement will not be stopped.",
+      "url": "https://x.com/i/web/status/2129766600702104062",
+      "created_at": "2026-12-07T05:03:46.000Z",
+      "media": []
+    },
+    {
+      "id": "github-22489299831",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-07T02:02:44.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6711 in",
+      "title": "dexsvpn",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6711#issuecomment-7469441122"
+    },
     {
       "id": "github-22457531244",
       "source": "github",
@@ -487,18 +538,6 @@
       "url": "https://github.com/pwa-builder/PWABuilder/compare/b705b3d9df45...16e072ca60cf"
     },
     {
-      "id": "github-28946871882",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-02T15:26:18.000Z",
-      "kind": "push",
-      "label": "Pushed",
-      "action": "Pushed commits to main in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/compare/bad0b7d34d0e...b705b3d9df45"
-    },
-    {
       "id": "github-29052329396",
       "source": "github",
       "context": "pwa-builder/PWABuilder",
@@ -775,54 +814,6 @@
           "alt_text": "",
           "width": 1440,
           "height": 1080,
-          "video": true
-        }
-      ]
-    },
-    {
-      "id": "x-2125673046753320986",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "I just had @GitHub Copilot remove an &lt;hr&gt;. It no longer makes sense for me to do even trivial HTML/CSS edits manually. It's a poor use of my time. Anyone else at this point yet, or are folks still doing some manual edits now and again?",
-      "url": "https://x.com/i/web/status/2125633145278185642",
-      "created_at": "2026-11-25T19:28:42.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2125499304492347600",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Respectfully, your post departs so significantly from reality on a matter of public concern that I feel compelled to respond... 1. In challenging circumstances such as this, you want the nation's best on the field. That is precisely why you call on NASA, putting our airborne and space-based sensors and some of the brightest scientific minds in the country to work. 2. Even if it's hyperbole, it is irresponsible to characterize this as a 'Chernobyl event' when there is no reactor and there are no fission products. This is a controlled detonation of aging explosive material and is being handled in the most responsible way possible. 3. And we did go to the Moon. To suggest otherwise is an insult to the hundreds of thousands of talented Americans who achieved the near impossible on July 20, 1969, and then did it five more times, because we are NASA and we could. It remains one of America's crowning achievements, acknowledged even by our greatest adversary at the time. It is disheartening th",
-      "url": "https://x.com/i/web/status/2125421987938066551",
-      "created_at": "2026-11-25T07:58:18.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2125491360518361342",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "I HAVE MY JOB BACK! #HuangMan ⚔️😎 https://t.co/ko2xWxrbWj",
-      "url": "https://x.com/i/web/status/2125317161128206392",
-      "created_at": "2026-11-25T07:26:44.000Z",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://pbs.twimg.com/amplify_video_thumb/2125316815706357761/img/aDgcCNFsvyBTLkJw.jpg",
-          "alt_text": "",
-          "width": 960,
-          "height": 720,
           "video": true
         }
       ]
