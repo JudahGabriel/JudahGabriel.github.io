@@ -1,7 +1,232 @@
 {
-  "generated_at": "2026-12-07T08:26:19.021Z",
-  "x_since_id": "2129833360755470606",
+  "generated_at": "2026-12-08T02:12:27.442Z",
+  "x_since_id": "2130093235720917016",
   "items": [
+    {
+      "id": "x-2130093235720917016",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "https://t.co/NBkWGUg6bl",
+      "url": "https://x.com/i/web/status/2130020533647634702",
+      "created_at": "2026-12-08T00:12:57.000Z",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY9aUMwXoAIsGc2.jpg",
+          "alt_text": "",
+          "width": 1264,
+          "height": 864,
+          "video": false
+        }
+      ]
+    },
+    {
+      "id": "github-22614476223",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-07T23:59:16.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6708 in",
+      "title": "Windows package fails for every site: \"Couldn't find a suitable base image\"",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6708#issuecomment-7500113154"
+    },
+    {
+      "id": "github-22609771742",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-07T23:08:06.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6708 in",
+      "title": "Windows package fails for every site: \"Couldn't find a suitable base image\"",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6708#issuecomment-7499027373"
+    },
+    {
+      "id": "github-22609766456",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-07T23:08:02.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6698 in",
+      "title": "PAACGE FOR STORE NOT DOWNLOADING",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6698#issuecomment-7499026048"
+    },
+    {
+      "id": "github-22608023412",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-07T22:49:37.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6707 in",
+      "title": "Error creating Google Play package",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6707#issuecomment-7498619425"
+    },
+    {
+      "id": "github-22605938904",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-07T22:28:24.000Z",
+      "kind": "review",
+      "label": "Review",
+      "action": "Reviewed pull request #6714 in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/pull/6714#pullrequestreview-6230737622"
+    },
+    {
+      "id": "github-22605816378",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-07T22:27:09.000Z",
+      "kind": "review",
+      "label": "Review",
+      "action": "Reviewed pull request #6710 in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/pull/6710#pullrequestreview-6230722195"
+    },
+    {
+      "id": "x-2130035489461973431",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "Microsoft is listening to your feedback! Windows 11 will finally tell you which app is stopping you from deleting or moving a folder, instead of just saying it's \"open in another program\" “When an action on a folder can’t be completed because it’s in use by another app, File Explorer now shows the app’s name whenever possible, so you can close the app and try again,” Microsoft explained in its release notes for Build 26340.10147. Raymond Chen explained the background in a 2012 post about finding which process has a file open. “Classically, there was no way to find out which process has a file open. A file object has a reference count, and when the reference count drops to zero, the file is closed. But there’s nobody keeping track of which processes own how many references.” Chen said this was intentional: “The file system doesn’t care who has the reference to the file object. Its job is to close the file when the last reference goes away.” However, things changed with the introduction ",
+      "url": "https://x.com/i/web/status/2129848984437145900",
+      "created_at": "2026-12-07T20:23:29.000Z",
+      "media": []
+    },
+    {
+      "id": "github-22590634797",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-07T20:05:18.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6697 in",
+      "title": "[BUG] Failed to fetch when packaging Silent Fantac for Microsoft Store",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6697#issuecomment-7494506584"
+    },
+    {
+      "id": "x-2130029027436249301",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "Happy Hanukkah to all those who celebrate on Earth and beyond! https://t.co/QWxUyJkcXm",
+      "url": "https://x.com/i/web/status/2130015515120644104",
+      "created_at": "2026-12-07T19:57:48.000Z",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130015479758561280/img/TFUp9QwTgfUcHgah.jpg",
+          "alt_text": "",
+          "width": 1080,
+          "height": 1920,
+          "video": true
+        }
+      ]
+    },
+    {
+      "id": "github-22588250990",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-07T19:42:55.000Z",
+      "kind": "pull-request",
+      "label": "Pull request",
+      "action": "Opened pull request #6716 in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/pull/6716"
+    },
+    {
+      "id": "x-2130021252719067532",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "War is over! Thank you @windowsinsider https://t.co/Jvi6MnU35F https://t.co/0Mq30dgRVc",
+      "url": "https://x.com/i/web/status/2128919471918141444",
+      "created_at": "2026-12-07T19:26:55.000Z",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYtw-XeXQAAC56_.jpg",
+          "alt_text": "",
+          "width": 1837,
+          "height": 1098,
+          "video": false
+        }
+      ]
+    },
+    {
+      "id": "x-2130018399925436860",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "I daily drive Windows 11 again after 5 years of MacOS (switched after the W11 launch debacle). This is why it’s usable now and in some cases better than MacOS - Taskbar finally fixed (labels, move it to top) - real monitor customization without BetterDisplay - Way better handling of high DPI (not just rendering everything 2x and scaling down) - Can actually play games without hacks - Remote Desktop protocol is incredible compared to the rubbish VNC stuff in MacOS or the oh so smart stream an entire video stream approach - “Face ID” Windows Hello, hello where is this on Mac? - No stupid external monitor restrictions (why did my MacBook Pro only support 2 external monitors?) - Bluetooth stack supporting LE LC3 audio for full stereo when the mic is on. Mac’s can’t do this even with AirPods without hacks I do miss the hardware and the iPad integration.",
+      "url": "https://x.com/i/web/status/2129714025034617324",
+      "created_at": "2026-12-07T19:15:35.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2130008509215633477",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "@FrumTikTok Religious yes, but willing to go to serve in the military and fight for the nation of Israel. Very different than today's Charedim.",
+      "url": "https://x.com/i/web/status/2129839897968312611",
+      "created_at": "2026-12-07T18:36:16.000Z",
+      "media": []
+    },
+    {
+      "id": "github-22570904957",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-07T17:04:42.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6715 in",
+      "title": "[BUG] Couldn't find a suitable base image",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6715#issuecomment-7489725451"
+    },
+    {
+      "id": "github-22570904583",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-07T17:04:42.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6713 in",
+      "title": "Windows Store package fails with 500 while processing a valid 1024×1024 PNG icon",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6713#issuecomment-7489725423"
+    },
     {
       "id": "x-2129833360755470606",
       "source": "x",
@@ -406,114 +631,6 @@
       "media": []
     },
     {
-      "id": "github-22160561852",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-03T17:02:10.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on issue #6697 in",
-      "title": "[BUG] Failed to fetch when packaging Silent Fantac for Microsoft Store",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6697#issuecomment-7385855350"
-    },
-    {
-      "id": "github-22160561626",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-03T17:02:10.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on issue #6698 in",
-      "title": "PAACGE FOR STORE NOT DOWNLOADING",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6698#issuecomment-7385855439"
-    },
-    {
-      "id": "github-22148084426",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-03T15:14:42.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6694 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6694#pullrequestreview-6172597512"
-    },
-    {
-      "id": "github-22147947482",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-03T15:13:26.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6689 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6689#pullrequestreview-6172597545"
-    },
-    {
-      "id": "github-22147906791",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-03T15:13:05.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6673 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6673#pullrequestreview-6172597534"
-    },
-    {
-      "id": "github-22064954662",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-02T23:31:03.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6506 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6506#pullrequestreview-6160946603"
-    },
-    {
-      "id": "github-22041183681",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-02T20:04:57.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on issue #6696 in",
-      "title": "Error creating Google Play package",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6696#issuecomment-7357181414"
-    },
-    {
-      "id": "github-22039518997",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-02T19:54:55.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6695 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6695#pullrequestreview-6156900725"
-    },
-    {
-      "id": "github-29017558140",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-02T15:27:02.000Z",
-      "kind": "push",
-      "label": "Pushed",
-      "action": "Pushed commits to main in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/compare/0f5bca45459d...26389277cdcf"
-    },
-    {
       "id": "github-29058118676",
       "source": "github",
       "context": "pwa-builder/PWABuilder",
@@ -574,18 +691,6 @@
       "url": "https://x.com/i/web/status/2127793471729840194",
       "created_at": "2026-12-02T05:47:37.000Z",
       "media": []
-    },
-    {
-      "id": "github-28994511333",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-01T23:33:15.000Z",
-      "kind": "push",
-      "label": "Pushed",
-      "action": "Pushed commits to main in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/compare/bbaa38cacc10...235eef9486eb"
     },
     {
       "id": "x-2127807836998787305",
@@ -715,102 +820,6 @@
         {
           "type": "video",
           "url": "https://pbs.twimg.com/amplify_video_thumb/2125948945356689408/img/rw6F6AGRKuhkdi0Y.jpg",
-          "alt_text": "",
-          "width": 1440,
-          "height": 1080,
-          "video": true
-        }
-      ]
-    },
-    {
-      "id": "x-2126033179765276745",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Unbelievable https://t.co/SNjYBx34Wp",
-      "url": "https://x.com/i/web/status/2125944931491496223",
-      "created_at": "2026-11-26T19:19:44.000Z",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYDfpg8XwAA497t.jpg",
-          "alt_text": "",
-          "width": 1153,
-          "height": 1003,
-          "video": false
-        }
-      ]
-    },
-    {
-      "id": "x-2125848216562471317",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "holy hell if you just saw this tweet go by your feed and didn't click on it, do so i think i watched on my phone and it wasn't loading fast enough. find a pc to watch it on and let it load. this is truly, truly bonkers https://t.co/NA6PjtqCPL",
-      "url": "https://x.com/i/web/status/2125737349124624653",
-      "created_at": "2026-11-26T07:04:45.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2125813816399376498",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "... the Riemann Hypothesis proof in just 76K lines of Lean ... This is starting to get very close to \"embarrassing that human mathematicians were not able to solve this by hand\" territory.",
-      "url": "https://x.com/i/web/status/2125756199102820581",
-      "created_at": "2026-11-26T04:48:04.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2125766886667452599",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "You know what wrecked me as a Muslim? The Dead Sea Scrolls. Bro, literally a kill shot to my theology. Once I understood what they proved, I couldn't reconcile them with Islam's claim that the Torah had been corrupted (which is their foundational claim). For years I was told the Jews and Christians changed God's revelation. Then archaeologists discovered copies of the Hebrew Scriptures hidden centuries before Islam. And what did they find? The EXACT SAME Torah. Man. Like word for WORD. The same prophets, the same promises and the same story. That mattered because the Quran repeatedly affirms the Torah that existed in Muhammad's day. So I had to ask: If the Torah was already corrupted… Why does the Quran tell people to consult it? And if the Dead Sea Scrolls show that the Torah we have today substantially matches the one preserved centuries before Muhammad... When did this corruption actually happen? Why would it have happened? That line of questioning changed my life. If the Torah wasn",
-      "url": "https://x.com/i/web/status/2125686391359041676",
-      "created_at": "2026-11-26T01:41:35.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2125701897374032021",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "We agree with @mozilla. Nearly 3 years after alternative browser engines on iOS were EU-mandated, zero launched due to remaining Apple restrictions. Forcing browsers to ship separate apps and re-acquire users is choice on paper, not in practice. https://t.co/RYI4tr6ANC",
-      "url": "https://x.com/i/web/status/2125258930775634095",
-      "created_at": "2026-11-25T21:23:20.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2125701202356948997",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Can you hear her? She's coming. https://t.co/MfSudMWH76",
-      "url": "https://x.com/i/web/status/2125338322687910371",
-      "created_at": "2026-11-25T21:20:34.000Z",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://pbs.twimg.com/amplify_video_thumb/2125337624999006208/img/_hXkO_eMQgLmk6pH.jpg",
           "alt_text": "",
           "width": 1440,
           "height": 1080,
