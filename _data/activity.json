@@ -1,7 +1,78 @@
 {
-  "generated_at": "2026-12-10T03:14:42.923Z",
-  "x_since_id": "2130138798348767721",
+  "generated_at": "2026-12-11T05:57:05.230Z",
+  "x_since_id": "2131090365088452773",
   "items": [
+    {
+      "id": "github-23045119114",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-11T02:02:59.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6727 in",
+      "title": "[BUG] Failed to fetch",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6727#issuecomment-7607192589"
+    },
+    {
+      "id": "github-23010413203",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-10T20:03:14.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6717 in",
+      "title": "[RELEASE][PWABUILDER|VSCODE|STARTER|ETC] X.X",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6717#issuecomment-7598790975"
+    },
+    {
+      "id": "x-2131090365088452773",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "I met a communist business owner. He didn't know that under communism his business would be illegal. @jubileemedia https://t.co/87CfyUHvHn",
+      "url": "https://x.com/i/web/status/2131057780497027528",
+      "created_at": "2026-12-10T18:15:11.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2131080338483122519",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Post",
+      "action": "Posted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "The books of Maccabees ends with a promising hope: finally, there's a new kid in town who will help us against these cursed Seleucids: the Romans. The descendants of Maccabees a century later: https://t.co/uertgKhLBI https://t.co/Stmx88LfWP",
+      "url": "https://x.com/judahgabriel/status/2131080338483122519",
+      "created_at": "2026-12-10T17:35:20.000Z",
+      "media": [
+        {
+          "type": "animated_gif",
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HZMeRVLbcAAUoDE.jpg",
+          "alt_text": "",
+          "width": 250,
+          "height": 140,
+          "video": true
+        }
+      ]
+    },
+    {
+      "id": "github-22977611151",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-10T15:20:05.000Z",
+      "kind": "review",
+      "label": "Review",
+      "action": "Reviewed pull request #6726 in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/pull/6726#pullrequestreview-6282735799"
+    },
     {
       "id": "github-22903516818",
       "source": "github",
@@ -315,52 +386,16 @@
       "url": "https://github.com/pwa-builder/PWABuilder/issues/6715#issuecomment-7534090827"
     },
     {
-      "id": "github-22749203720",
+      "id": "github-29710457237",
       "source": "github",
       "context": "pwa-builder/PWABuilder",
       "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-08T23:04:00.000Z",
-      "kind": "issue",
-      "label": "Issue",
-      "action": "Closed issue #6722 in",
-      "title": "[BUG] Windows (Microsoft Store) package fails: \"Couldn't find a suitable base image\" even with valid 512px and 1024px PNG icons",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6722"
-    },
-    {
-      "id": "github-22749203570",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-08T23:03:58.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on issue #6722 in",
-      "title": "[BUG] Windows (Microsoft Store) package fails: \"Couldn't find a suitable base image\" even with valid 512px and 1024px PNG icons",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6722#issuecomment-7534089677"
-    },
-    {
-      "id": "github-22749136198",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-08T23:03:18.000Z",
-      "kind": "issue",
-      "label": "Issue",
-      "action": "Closed issue #6696 in",
-      "title": "Error creating Google Play package",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6696"
-    },
-    {
-      "id": "github-22748642568",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-08T22:58:03.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on issue #6708 in",
-      "title": "Windows package fails for every site: \"Couldn't find a suitable base image\"",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6708#issuecomment-7533956627"
+      "created_at": "2026-12-08T22:50:27.000Z",
+      "kind": "push",
+      "label": "Pushed",
+      "action": "Pushed commits to main in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/compare/dbdd64fb3b18...8650820ed696"
     },
     {
       "id": "x-2130138798348767721",
@@ -790,32 +825,6 @@
       "title": "Wow. Big. https://t.co/tf4F1hdtLE",
       "url": "https://x.com/i/web/status/2126834507613368693",
       "created_at": "2026-11-29T01:08:56.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2126535898468933794",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "It appears that vibe coders on R*ddit have learned that you can edit files via notepad and make changes to the programs, without burning any tokens. Amazing discovery. https://t.co/j5Z2U1wOlA",
-      "url": "https://x.com/i/web/status/2126268557902110875",
-      "created_at": "2026-11-28T04:37:21.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2126241456935592130",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Rabbi Pinchas Polonsky, a prominent Religious Zionist thinker, responding to a Christian antisemite: “You are consumed by a satanic hatred of Jesus. You profess him to be God, but deep down you hate him because he imposed moral restraints on you, whereas you want to kill, rob and rape. And since you cannot admit this hatred even to yourself, you repress it in the Freudian sense, and it manifests itself as hatred of the Jews — the people among whom Jesus was born. The entire iconostasis in your churches consists of Jews. You extol them in words but hate them in your heart. And so, upon leaving church, as a form of psychological compensation, you want to annihilate all living Jews. Until you are cured of this Satanism, your culture will continue to disintegrate.” (Translated from Russian.)",
-      "url": "https://x.com/i/web/status/2126034591131603336",
-      "created_at": "2026-11-27T09:07:21.000Z",
       "media": []
     },
     {
