@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-13T04:35:44.697Z",
-  "x_since_id": "2131951487135998220",
+  "generated_at": "2026-12-14T03:49:43.930Z",
+  "x_since_id": "2132003876551397866",
   "items": [
+    {
+      "id": "x-2132003876551397866",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "the question marks are hilarious https://t.co/UOgthAlHUu",
+      "url": "https://x.com/i/web/status/2131788541847916569",
+      "created_at": "2026-12-13T06:45:09.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2131996841969598667",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Post",
+      "action": "Posted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "Actual courage https://t.co/VNzTBcb2tS",
+      "url": "https://x.com/judahgabriel/status/2131996841969598667",
+      "created_at": "2026-12-13T06:17:12.000Z",
+      "media": []
+    },
     {
       "id": "x-2131951487135998220",
       "source": "x",
@@ -790,32 +816,6 @@
       "title": "So close to Hebrew any Hebrew-speaker can understand it. That’s how close early Christianity is to Judaism. https://t.co/9xybMEspNz",
       "url": "https://x.com/i/web/status/2128692007908622655",
       "created_at": "2026-12-04T20:36:33.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2128950507633020995",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "My newest article for The Christian Post https://t.co/BOtZMkifrl",
-      "url": "https://x.com/i/web/status/2127859889028690198",
-      "created_at": "2026-12-04T20:32:09.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2128930683943039294",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Jesus attended Jerusalem for the celebration of Hanukkah (feast of Dedication) in John 10:22-23 If Jesus had any issue with it we don't see it in the text. It is implied that he celebrated it given that he was not usually in Jerusalem but regularly travelled there for feasts. The text of John's Gospel implies that the feast is the occasion for Jesus showing up in Jerusalem (as it would have been for many Jews that day). One could be concerned that the Jews were celebrating a day not expressly commanded in the OT but that is not new and not something inherently wrong. Several events happen in the OT for which later Jews would have some kind of commemoration, with no hint of condemnation in the text of Scripture. If a Jew believes in Jesus they do not need to stop celebrating Hannukah. The New Testament is consistent on this sort of thing.",
-      "url": "https://x.com/i/web/status/2128929871598596184",
-      "created_at": "2026-12-04T19:13:23.000Z",
       "media": []
     },
     {
