@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-17T06:00:28.764Z",
+  "generated_at": "2026-12-17T17:56:48.135Z",
   "x_since_id": "2133327130864083402",
   "items": [
+    {
+      "id": "github-23862336923",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-17T17:06:37.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6742 in",
+      "title": "[BUG] PWABuilder blocked by hosting firewall – HTTP 454",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6742#issuecomment-7813959300"
+    },
     {
       "id": "x-2133327130864083402",
       "source": "x",
@@ -74,6 +86,18 @@
       "url": "https://github.com/pwa-builder/PWABuilder/compare/33ca7628894d...334cec52e0be"
     },
     {
+      "id": "github-30416990000",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-16T21:44:34.000Z",
+      "kind": "push",
+      "label": "Pushed",
+      "action": "Pushed commits to dependabot/npm_and_yarn/components/pwa-install/multi-3cb964c8a2 in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/compare/5270616d3db0...8fc88daeda3f"
+    },
+    {
       "id": "github-23742678864",
       "source": "github",
       "context": "pwa-builder/PWABuilder",
@@ -120,6 +144,18 @@
       "action": "Reviewed pull request #6686 in",
       "title": null,
       "url": "https://github.com/pwa-builder/PWABuilder/pull/6686#pullrequestreview-6380484888"
+    },
+    {
+      "id": "github-30411941686",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-16T21:10:44.000Z",
+      "kind": "push",
+      "label": "Pushed",
+      "action": "Pushed commits to dependabot/npm_and_yarn/apps/blog/terser-5.51.4 in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/compare/214a8ca533b4...8101a503d15a"
     },
     {
       "id": "github-30372215488",
@@ -568,42 +604,6 @@
       "url": "https://x.com/i/web/status/2131857191892066653",
       "created_at": "2026-12-13T03:16:14.000Z",
       "media": []
-    },
-    {
-      "id": "github-23178266021",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-12T02:08:49.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on issue #6728 in",
-      "title": "[BUG] Microsoft Store packaging fails with Status Code 500 (makeappx.exe exited with code 1)",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6728#issuecomment-7642018582"
-    },
-    {
-      "id": "github-23178263206",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-12T02:08:47.000Z",
-      "kind": "issue",
-      "label": "Issue",
-      "action": "Reopened issue #6728 in",
-      "title": "[BUG] Microsoft Store packaging fails with Status Code 500 (makeappx.exe exited with code 1)",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6728"
-    },
-    {
-      "id": "github-23178221585",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-12T02:08:07.000Z",
-      "kind": "issue",
-      "label": "Issue",
-      "action": "Closed issue #6728 in",
-      "title": "[BUG] Microsoft Store packaging fails with Status Code 500 (makeappx.exe exited with code 1)",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6728"
     },
     {
       "id": "x-2131508784740893156",
