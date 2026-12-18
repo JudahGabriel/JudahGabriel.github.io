@@ -16,7 +16,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -37,17 +37,27 @@ jobs:
           X_USER_ID: ${{ vars.X_USER_ID }}
         run: node scripts/fetch-activity.mjs
 
-      - name: Commit feed if changed
+      - name: Publish new Kineti activity to Blogger
+        id: crosspost
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        env:
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+        run: node scripts/publish-kineti.mjs
+
+      - name: Commit feed and publication records if changed
         id: commit
         run: |
-          if git diff --quiet -- _data/activity.json; then
+          if git diff --quiet -- _data/activity.json _data/blog-publications.json; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add _data/activity.json
-          git commit -m "Refresh activity feed"
+          git add _data/activity.json _data/blog-publications.json
+          git commit -m "Refresh activity feed and blog publication records"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
           echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -57,3 +67,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || echo "::warning::Pages build request failed; the push may still trigger a build."
+
+      - name: Report Blogger publication failure after saving progress
+        if: always() && steps.crosspost.outcome == 'failure'
+        run: |
+          echo "::error::Blogger crossposting failed. Inspect the publishing step; queued posts and publication checkpoints were saved if the commit step succeeded."
+          exit 1

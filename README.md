@@ -68,3 +68,89 @@ invalid or unavailable source preserves cached Facebook activity and logs a
 warning. A blocked or incomplete browser capture must leave the source unchanged.
 Automated publication commits only intended source, image, and generated-feed
 files, preserves concurrent remote updates, and verifies the live Pages build.
+
+## Automatic Kineti blog crossposting
+
+The existing 12-hour activity workflow also publishes X and Facebook entries to
+<https://blog.judahgabriel.com/> when their `title` contains `#kineti`
+(case-insensitive) and their original `created_at` is **strictly after
+`2026-12-18T00:00:00.000Z`**. Matching entries already in the feed after that
+cutoff are eligible on the first run. Publishing runs only on `main`, not on
+feature branches, and creates live posts rather than drafts.
+
+Each source entry becomes a blog post with its first nonempty line as the title
+(up to 120 characters), available feed text, images with alt text, original
+timestamp, and a link back to the source. The `#kineti` marker is removed from the
+blog text. Facebook images use their permanent public GitHub Pages URLs; X images
+use the image URLs supplied by X. Videos and animated GIFs use their available
+preview image linked to the original post, not a copied video file. Text is
+escaped before conversion to HTML; links and paragraph breaks are preserved
+where available in the feed. X's existing collector normalizes whitespace and
+limits text to 1,000 characters, so crossposting cannot restore text it omitted.
+
+### One-time Blogger authorization
+
+Configure these **repository Actions secrets**; never put tokens in a commit,
+Actions variable, workflow output, or chat:
+
+- `BLOGGER_CLIENT_ID`
+- `BLOGGER_CLIENT_SECRET`
+- `BLOGGER_REFRESH_TOKEN`
+
+In your Google Cloud project, enable **Blogger API v3** and configure the OAuth
+consent screen for your own use. Use an OAuth client and authorize the Google
+account that can publish to this blog with the scope
+`https://www.googleapis.com/auth/blogger` and **offline access**, obtaining a
+refresh token. The publisher discovers and verifies this specific blog by URL;
+no blog ID setting is needed.
+
+One option for the one-time exchange is Google's
+[OAuth 2.0 Playground](https://developers.google.com/oauthplayground/). Create a
+**Web application** OAuth client with
+`https://developers.google.com/oauthplayground` as an authorized redirect URI.
+In the Playground settings, select **Use your own OAuth credentials**, enter that
+client's ID and secret, and use offline access. Authorize the Blogger scope and
+exchange the authorization code for tokens. Store the client ID, client secret,
+and refresh token as the three secrets above; the short-lived access token is
+not needed. Use your own client rather than the Playground's default credentials.
+Google consent apps left in **Testing** generally issue refresh tokens that
+expire after seven days for this scope; configure an appropriate production
+consent setup for unattended use. Follow Google's consent/verification
+requirements for your app.
+
+After merging this change and configuring the secrets, run **Refresh activity**
+from Actions on `main` for the first publication, or wait for its schedule.
+Missing or expired authorization fails the publishing step visibly, while the
+workflow still saves activity updates and queued work.
+
+### Publication records and recovery
+
+`_data/blog-publications.json` is the durable queue and publication record.
+Eligible entries are queued before authorization, so an authorization failure
+does not lose them when they leave the rolling feed. Successful entries store
+their Blogger ID, blog URL, and source URL. Posts are labelled `kineti-crosspost`;
+the publisher checks **all pages** of live posts with that label for their
+original-source footer before inserting. Do not remove the label/footer or reset
+publication records: those are the duplicate-recovery mechanisms. X and Facebook
+are separate source entries, even if they contain the same text.
+
+Before each insert, the publisher checkpoints the entry as `pending`. A confirmed
+client rejection (for example HTTP 403 or 429) restores it to `queued` for a later
+run. A timeout, server error, or malformed success leaves it `pending`, since
+Blogger might already have created the post. On the next run, a matching live
+post is recorded without reinserting. If no match is found, the job stops with a
+manual-verification error rather than risking a duplicate.
+
+For an unresolved `pending` entry, inspect Blogger's live posts, drafts, and
+scheduled posts for that entry's source URL. If the post exists, publish it with
+its `kineti-crosspost` label and original-source footer intact, then rerun the
+workflow. Only after confirming that no post was created, change that entry's
+`status` from `pending` to `queued`, commit the state file, and rerun. Do not
+delete the entry. Corrupt or missing state files fail closed.
+
+The workflow commits both the activity feed and publication records even after a
+publisher error, then reports the job as failed. If the runner is terminated or
+the commit/push fails after an insert, local checkpoints may not reach GitHub;
+check Blogger before rerunning an uncertain publication. Blogger does not offer
+an insert idempotency key, so this cannot promise exactly-once delivery across a
+lost checkpoint and an unobservable remote write.
