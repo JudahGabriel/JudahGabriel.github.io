@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-18T05:32:03.158Z",
+  "generated_at": "2026-12-18T17:44:45.198Z",
   "x_since_id": "2133673655918014763",
   "items": [
+    {
+      "id": "github-23996815040",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-18T17:04:41.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6747 in",
+      "title": "Error creating Google Play package",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6747#issuecomment-7847561488"
+    },
+    {
+      "id": "github-23996768218",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-18T17:04:18.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6748 in",
+      "title": "[VSCODE]",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6748#issuecomment-7847551895"
+    },
+    {
+      "id": "github-23996759990",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-18T17:04:17.000Z",
+      "kind": "issue",
+      "label": "Issue",
+      "action": "Closed issue #6744 in",
+      "title": "[BUG] Windows (Microsoft Store) package generation fails for all sites: \"Failed to fetch\" on /msix/generatezip",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6744"
+    },
+    {
+      "id": "github-23996760523",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-18T17:04:15.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6744 in",
+      "title": "[BUG] Windows (Microsoft Store) package generation fails for all sites: \"Failed to fetch\" on /msix/generatezip",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6744#issuecomment-7847550785"
+    },
     {
       "id": "github-23918829390",
       "source": "github",
@@ -25,6 +73,18 @@
       "action": "Commented on issue #6744 in",
       "title": "[BUG] Windows (Microsoft Store) package generation fails for all sites: \"Failed to fetch\" on /msix/generatezip",
       "url": "https://github.com/pwa-builder/PWABuilder/issues/6744#issuecomment-7824957628"
+    },
+    {
+      "id": "github-30524689793",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-17T23:45:59.000Z",
+      "kind": "push",
+      "label": "Pushed",
+      "action": "Pushed commits to user/judahgabriel/fix-android-status-polling in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/compare/e9010fb6c740...56ad6450988d"
     },
     {
       "id": "github-23904254836",
@@ -438,30 +498,6 @@
       "url": "https://github.com/pwa-builder/PWABuilder/compare/2dab5c10915a...bdb018d47338"
     },
     {
-      "id": "github-23729413264",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-16T19:18:35.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on pull request #6737 in",
-      "title": "Retry transient Google Play package status failures",
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6737#issuecomment-7782760924"
-    },
-    {
-      "id": "github-23727261753",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-16T18:59:53.000Z",
-      "kind": "pull-request",
-      "label": "Pull request",
-      "action": "Merged pull request #6732 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6732"
-    },
-    {
       "id": "x-2133274450393174372",
       "source": "x",
       "kind": "x",
@@ -577,42 +613,6 @@
       "url": "https://x.com/i/web/status/2132878256185499819",
       "created_at": "2026-12-16T17:58:20.000Z",
       "media": []
-    },
-    {
-      "id": "github-23715624347",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-16T17:19:44.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on issue #6736 in",
-      "title": "Error creating Google Play package",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6736#issuecomment-7779448726"
-    },
-    {
-      "id": "github-23715621838",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-16T17:19:43.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on issue #6735 in",
-      "title": "Error creating Google Play package",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6735#issuecomment-7779448330"
-    },
-    {
-      "id": "github-23729415029",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-16T17:17:09.000Z",
-      "kind": "pull-request",
-      "label": "Pull request",
-      "action": "Closed pull request #6737 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6737"
     },
     {
       "id": "x-2132881175341609203",
