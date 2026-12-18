@@ -126,11 +126,14 @@ workflow still saves activity updates and queued work.
 ### Publication records and recovery
 
 `_data/blog-publications.json` is the durable queue and publication record.
-Eligible entries are queued before authorization, so an authorization failure
-does not lose them when they leave the rolling feed. Successful entries store
+Existing eligible entries are queued **before refreshing the rolling feed**, and
+new entries are queued before authorization, so refresh pruning or an
+authorization failure does not lose them. Queue-only capture can also be run
+locally without credentials using `node scripts/publish-kineti.mjs --queue-only`.
+Successful entries store
 their Blogger ID, blog URL, and source URL. Posts are labelled `kineti-crosspost`;
 the publisher checks **all pages** of live posts with that label for their
-original-source footer before inserting. Do not remove the label/footer or reset
+complete original-source footer at the end of the body before inserting. Do not remove the label/footer or reset
 publication records: those are the duplicate-recovery mechanisms. X and Facebook
 are separate source entries, even if they contain the same text.
 

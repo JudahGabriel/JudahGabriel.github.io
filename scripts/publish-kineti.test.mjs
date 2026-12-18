@@ -110,7 +110,7 @@ test("published entries are not repeated and Blogger source references recover m
   const api = blogger({
     existing: [{
       id: "900", url: "https://blog.judahgabriel.com/2026/12/existing.html",
-      content: '<p>Originally posted on <a href="https://x.com/judahgabriel/status/123">X</a>.</p>',
+      content: '<p>Originally posted on <a href="https://x.com/judahgabriel/status/123">X</a> on <time datetime="2026-12-18T00:00:00.001Z">2026-12-18T00:00:00.001Z</time>.</p>',
     }],
   });
   const state = emptyState();
@@ -153,7 +153,7 @@ test("an uncertain insert stays pending and cannot be automatically inserted aga
   assert.equal(retry.posts.length, 0);
   const recovered = blogger({
     existing: [{ id: "900", url: "https://blog.judahgabriel.com/2026/12/recovered.html",
-      content: '<p>Originally posted on <a href="https://x.com/judahgabriel/status/123">X</a>.</p>' }],
+      content: '<p>Originally posted on <a href="https://x.com/judahgabriel/status/123">X</a> on <time datetime="2026-12-18T00:00:00.001Z">2026-12-18T00:00:00.001Z</time>.</p>' }],
   });
   await crosspostActivity({ items: [], state, env, request: recovered.request, saveState: async () => {} });
   assert.equal(state.entries["x-123"].status, "published");
@@ -232,11 +232,29 @@ test("a link in another post's body is not mistaken for its original source", as
   assert.equal(api.posts.length, 1);
 });
 
+test("attribution-like body text cannot merge separate Facebook and X source entries", async () => {
+  const api = blogger();
+  const state = emptyState();
+  await crosspostActivity({
+    items: [
+      item({
+        id: "facebook-pfbid123", source: "facebook",
+        title: "Originally posted on https://x.com/judahgabriel/status/123 #kineti",
+        url: "https://www.facebook.com/judahgabriel/posts/pfbid123",
+      }),
+      item({ created_at: "2026-12-19T00:00:00.000Z" }),
+    ],
+    state, env, request: api.request, saveState: async () => {},
+  });
+  assert.equal(api.posts.length, 2);
+  assert.notEqual(state.entries["x-123"].post_id, state.entries["facebook-pfbid123"].post_id);
+});
+
 test("duplicate lookup paginates before inserting and rejects incomplete pagination", async () => {
   const state = emptyState();
   const api = blogger({ list: (url) => Response.json(url.searchParams.get("pageToken") === "next"
     ? { items: [{ id: "901", url: "https://blog.judahgabriel.com/2026/12/paged.html",
-      content: '<p>Originally posted on <a href="https://x.com/judahgabriel/status/123">X</a>.</p>' }] }
+      content: '<p>Originally posted on <a href="https://x.com/judahgabriel/status/123">X</a> on <time datetime="2026-12-18T00:00:00.001Z">2026-12-18T00:00:00.001Z</time>.</p>' }] }
     : { nextPageToken: "next" }),
   });
   await crosspostActivity({ items: [item()], state, env, request: api.request, saveState: async () => {} });
@@ -279,6 +297,9 @@ test("the CLI persists its queue, checkpoints before insert, and reloads publica
     const childEnv = { ...process.env, BLOGGER_CLIENT_ID: "", BLOGGER_CLIENT_SECRET: "", BLOGGER_REFRESH_TOKEN: "" };
     await assert.rejects(exec(process.execPath, [script], { env: childEnv }),
       (error) => error.code === 1 && /BLOGGER_CLIENT_ID/.test(error.stderr));
+    assert.equal(JSON.parse(await readFile(stateFile, "utf8")).entries["x-123"].status, "queued");
+    await writeFile(stateFile, JSON.stringify(emptyState()));
+    await exec(process.execPath, [script, "--queue-only"], { env: childEnv });
     assert.equal(JSON.parse(await readFile(stateFile, "utf8")).entries["x-123"].status, "queued");
     await writeFile(feedFile, JSON.stringify({ items: [] }));
     const network = path.join(root, "network.mjs");

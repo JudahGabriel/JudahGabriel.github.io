@@ -117,7 +117,7 @@ function postReference(post) {
   return { post_id: String(post.id), url: url.href };
 }
 
-export async function crosspostActivity({ items, state, env = process.env, request = fetch, saveState }) {
+async function queueActivity({ items, state, saveState }) {
   if (!Array.isArray(items)) throw new Error("Activity feed must contain an items array.");
   validateState(state);
   const candidates = items.filter(eligible);
@@ -131,6 +131,10 @@ export async function crosspostActivity({ items, state, env = process.env, reque
     }
   }
   if (changed) await saveState();
+}
+
+export async function crosspostActivity({ items, state, env = process.env, request = fetch, saveState }) {
+  await queueActivity({ items, state, saveState });
   const queue = Object.values(state.entries).filter((entry) => entry.status !== "published")
     .sort((a, b) => Date.parse(a.item.created_at) - Date.parse(b.item.created_at));
   if (queue.length === 0) return;
@@ -203,9 +207,10 @@ export async function crosspostActivity({ items, state, env = process.env, reque
   for (const entry of queue) {
     const { item } = entry;
     const source = sourceUrl(item);
-    const found = existing.find((post) =>
-      [...post.content.matchAll(/Originally posted on\s+<a\b[^>]*\bhref\s*=\s*["']([^"']+)["']/gi)]
-        .some((match) => match[1].replace(/&amp;/g, "&") === source));
+    const found = existing.find((post) => {
+      const footer = post.content.match(/<p\b[^>]*>\s*Originally posted on\s+<a\b[^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*>[^<]*<\/a>\s+on\s+<time\b[^>]*\bdatetime\s*=\s*["'][^"']+["'][^>]*>[^<]*<\/time>\.\s*<\/p>\s*$/i);
+      return footer?.[1].replace(/&amp;/g, "&") === source;
+    });
     if (found) {
       state.entries[item.id] = { status: "published", source_url: source, ...postReference(found) };
       await saveState();
@@ -239,9 +244,14 @@ export async function crosspostActivity({ items, state, env = process.env, reque
 }
 
 async function main() {
+  const args = process.argv.slice(2);
+  if (args.length > 1 || (args.length === 1 && args[0] !== "--queue-only")) {
+    throw new Error("Usage: node scripts/publish-kineti.mjs [--queue-only]");
+  }
+  const queueOnly = args[0] === "--queue-only";
   const feed = JSON.parse(await readFile(new URL("activity.json", DATA), "utf8"));
   const state = JSON.parse(await readFile(STATE_FILE, "utf8"));
-  await crosspostActivity({
+  await (queueOnly ? queueActivity : crosspostActivity)({
     items: feed.items, state,
     saveState: async () => {
       const tmp = fileURLToPath(STATE_FILE) + ".tmp";
@@ -249,7 +259,8 @@ async function main() {
       await rename(tmp, STATE_FILE);
     },
   });
-  console.log("Blogger crossposting complete; no unpublished matching entries remain.");
+  console.log(queueOnly ? "Eligible Kineti activity queued without publishing."
+    : "Blogger crossposting complete; no unpublished matching entries remain.");
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {

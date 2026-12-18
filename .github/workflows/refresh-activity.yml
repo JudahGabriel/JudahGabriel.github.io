@@ -27,6 +27,12 @@ jobs:
       - name: Test activity collectors
         run: node --test scripts/*.test.mjs
 
+      - name: Queue existing Kineti activity before refreshing
+        id: queue
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        run: node scripts/publish-kineti.mjs --queue-only
+
       - name: Fetch public activity
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -39,7 +45,7 @@ jobs:
 
       - name: Publish new Kineti activity to Blogger
         id: crosspost
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && steps.queue.outcome == 'success'
         continue-on-error: true
         env:
           BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
@@ -69,7 +75,7 @@ jobs:
         run: gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || echo "::warning::Pages build request failed; the push may still trigger a build."
 
       - name: Report Blogger publication failure after saving progress
-        if: always() && steps.crosspost.outcome == 'failure'
+        if: always() && (steps.queue.outcome == 'failure' || steps.crosspost.outcome == 'failure')
         run: |
           echo "::error::Blogger crossposting failed. Inspect the publishing step; queued posts and publication checkpoints were saved if the commit step succeeded."
           exit 1
