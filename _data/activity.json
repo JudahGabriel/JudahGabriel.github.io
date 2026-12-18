@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:44:45.198Z",
+  "generated_at": "2026-12-18T19:56:36.199Z",
   "x_since_id": "2133673655918014763",
   "items": [
     {
@@ -49,6 +49,26 @@
       "action": "Commented on issue #6744 in",
       "title": "[BUG] Windows (Microsoft Store) package generation fails for all sites: \"Failed to fetch\" on /msix/generatezip",
       "url": "https://github.com/pwa-builder/PWABuilder/issues/6744#issuecomment-7847550785"
+    },
+    {
+      "id": "facebook-pfbid024DmKpqF1mm8vm9avNU25f3xYSYdv9SVTyLx5nLX37GrcPwSt4ZD6hotqTcEzQJH2l",
+      "source": "facebook",
+      "kind": "facebook",
+      "label": "Facebook post",
+      "action": "Posted on",
+      "context": "Facebook",
+      "context_url": "https://www.facebook.com/judahgabriel/",
+      "title": "In English, the planets are named after Greco-Roman gods. Hebrew doesn't follow suit! I like the Hebrew names better.",
+      "media": [
+        {
+          "url": "/assets/facebook/10164255742588003-1.jpg",
+          "width": 526,
+          "height": 789,
+          "alt_text": "The Planets in Hebrew: an infographic showing all eight planets in order from the Sun, with their English and Hebrew names, transliterations, meanings, and origins."
+        }
+      ],
+      "url": "https://www.facebook.com/judahgabriel/posts/pfbid024DmKpqF1mm8vm9avNU25f3xYSYdv9SVTyLx5nLX37GrcPwSt4ZD6hotqTcEzQJH2l",
+      "created_at": "2026-12-18T05:24:00.000Z"
     },
     {
       "id": "github-23918829390",

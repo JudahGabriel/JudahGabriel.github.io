@@ -44,3 +44,27 @@ console.
 See [X pricing](https://docs.x.com/x-api/getting-started/pricing).
 
 Run regression tests with `node --test scripts/*.test.mjs`.
+
+## Facebook activity
+
+A Copilot session automation checks the public profile at
+<https://www.facebook.com/judahgabriel/> every 24 hours. It publishes new posts
+authored by the profile owner, not comments, with their full text, original dates,
+images, and links. This is separate from the existing 12-hour Actions refresh.
+The computer hosting that session must be available; Facebook may require manual
+sign-in. No Facebook credentials are stored in this repository or automation.
+
+Browser-verified posts live in `_data/facebook.json` as an `items` array. Each
+capture has a canonical profile post `url`, timezone-qualified `created_at`,
+`title` (full text, or null for image-only posts), and `media` array. Images have
+`url`, `width`, `height`, and descriptive `alt_text`; save the image itself under
+`assets/facebook/` and use `/assets/facebook/filename.png` (or `.jpg`, `.jpeg`,
+`.webp`) rather than expiring Facebook CDN URLs. Videos link to the original post.
+
+The collector validates this source, deduplicates by post ID, and retains the
+latest 30 Facebook posts. Run `node scripts/fetch-activity.mjs` after updating it.
+The scheduled Actions refresh merges these entries with the other feeds; an
+invalid or unavailable source preserves cached Facebook activity and logs a
+warning. A blocked or incomplete browser capture must leave the source unchanged.
+Automated publication commits only intended source, image, and generated-feed
+files, preserves concurrent remote updates, and verifies the live Pages build.

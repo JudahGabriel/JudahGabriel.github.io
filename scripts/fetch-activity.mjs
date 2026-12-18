@@ -6,6 +6,7 @@ import { readFile, writeFile, rename } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { fetchXActivity } from "./x-activity.mjs";
+import { fetchFacebookActivity } from "./facebook-activity.mjs";
 
 const USER = "judahgabriel";
 const MAX_PAGES = 3;
@@ -240,6 +241,7 @@ async function main() {
   const sources = [
     { id: "github", load: fetchGitHub },
     ...BLOGS.map((blog) => ({ id: blog.id, load: () => fetchBlog(blog) })),
+    { id: "facebook", load: fetchFacebookActivity },
     { id: "x", load: async () => {
       const result = await fetchXActivity(previousItems.filter((item) => item.source === "x"), xSinceId);
       xSinceId = result.sinceId ?? xBackfillRestoreId;

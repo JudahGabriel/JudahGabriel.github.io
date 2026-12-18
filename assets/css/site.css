@@ -172,6 +172,7 @@ main:focus:not(:focus-visible) { outline: none; }
   overflow-wrap: anywhere;
 }
 .activity-time a { color: var(--muted); }
+.source-facebook .activity-title { white-space: pre-wrap; }
 
 .x-media-gallery {
   display: grid;

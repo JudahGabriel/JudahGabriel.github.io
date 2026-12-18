@@ -13,6 +13,8 @@ description: Judah Gabriel Himango — principal software engineer. Recent publi
       and <a href="https://debuggerdotbreak.judahgabriel.com/">DebuggerDotBreak</a>.
       {%- assign x_items = feed.items | where: "source", "x" -%}
       {% if x_items.size > 0 %} Also on <a href="https://x.com/judahgabriel">X</a>.{% endif %}
+      {%- assign facebook_items = feed.items | where: "source", "facebook" -%}
+      {% if facebook_items.size > 0 %} Also on <a href="https://www.facebook.com/judahgabriel/">Facebook</a>.{% endif %}
       {%- if feed.generated_at %}
       Last updated <time datetime="{{ feed.generated_at | escape }}">{{ feed.generated_at | date: "%B %-d, %Y at %H:%M UTC" }}</time>.
       {%- endif %}
@@ -32,12 +34,15 @@ description: Judah Gabriel Himango — principal software engineer. Recent publi
         {%- if item.title %}
         <p class="activity-title">{% if item.url %}<a href="{{ item.url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</p>
         {%- endif %}
-        {%- if item.source == "x" and item.media and item.media.size > 0 %}
-        <div class="x-media-gallery" aria-label="Media attached to X post">
-          {%- for media in item.media limit: 4 %}
+        {%- if item.source == "x" or item.source == "facebook" %}
+        {%- if item.media and item.media.size > 0 %}
+        {%- assign media_limit = 4 -%}
+        {%- if item.source == "facebook" %}{% assign media_limit = item.media.size %}{% endif %}
+        <div class="x-media-gallery" aria-label="Media attached to {{ item.context | escape }} post">
+          {%- for media in item.media limit: media_limit %}
           <a class="x-media-frame{% if media.video %} x-media-video{% endif %}"
              href="{{ item.url | escape }}"
-             aria-label="Open original X post: {{ media.alt_text | default: 'View attached media' | escape }}"
+             aria-label="Open original {{ item.context | escape }} post: {{ media.alt_text | default: 'View attached media' | escape }}"
              style="aspect-ratio: {{ media.width | escape }} / {{ media.height | escape }};">
             <img src="{{ media.url | escape }}"
                  alt="{{ media.alt_text | escape }}"
@@ -49,6 +54,7 @@ description: Judah Gabriel Himango — principal software engineer. Recent publi
           </a>
           {%- endfor %}
         </div>
+        {%- endif %}
         {%- endif %}
         <p class="activity-time"><a href="{{ item.url | default: item.context_url | escape }}"><time datetime="{{ item.created_at | escape }}">{{ item.created_at | date: "%b %-d, %Y" }}</time></a></p>
       </div>
