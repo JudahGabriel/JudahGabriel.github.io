@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-19T00:58:54.092Z",
-  "x_since_id": "2134078263140155584",
+  "generated_at": "2026-12-19T05:23:03.534Z",
+  "x_since_id": "2134118847255085125",
   "items": [
+    {
+      "id": "x-2134118847255085125",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "Yes, my father Dennis and Charlie were close. Yes, Charlie kept Shabbat. Yes, Charlie listened and learned from a religious Jew. That doesn’t mean he in anyway shape or form was moving away from Christianity. It means that Jews and Christians working together are stronger than apart. The attempt being made after my father spoke at AmFest to claim that everything he said about his relationship with Charlie was a lie because something something the Jews, is pathetic and those pushing it are actually advocating for the opposite of everything Charlie stood for. Were those people backstage when @MrsErikaKirk came over teary eyed and was with him? Were the X wannabe crusaders in the hospital room with Charlie dedicated his book to him? Were those whose sole purpose is to divide, take over and redefine conservatism as a whole, part of their relationship? Of course not. Do any of you actually want to heal? Do any of you actually want to win? Do any of you actually want a religious and spiritua",
+      "url": "https://x.com/i/web/status/2134088573754466365",
+      "created_at": "2026-12-19T02:49:17.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2134118603775733897",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "I had drinks with a few product engineers at Meta and other big tech companies this week. We're all very optimistic about AI, yet none of us came close to predicting this year. We tried to recount the last 12 months together and it was equal parts funny, unsettling and deeply existential. Here's how it went: Nov '25: Work has become so much more fun. I have this ChatGPT window INSIDE my VSCode. It writes my tests, answers questions instantly, catches mistakes. Autocomplete is the best it's ever been. It writes the whole function as soon as i type the name. Dec '25: @PatrickToulme walks over to my desk one afternoon and tells me how I had to, I just HAD to try this Claude code thing. I tell him no I love my current setup and didn't like claude when i tried it. He tells me Claude has this new model called opus 4.5 and is now way better than before. He then demos me some work he did in last couple weeks which is more than his team's entire half's roadmap. I'm blown away. Jan '26: A friend",
+      "url": "https://x.com/i/web/status/2133642782275235963",
+      "created_at": "2026-12-19T02:48:19.000Z",
+      "media": []
+    },
     {
       "id": "kineti-https://blog.judahgabriel.com/2026/12/in-english-planets-are-named-after.html",
       "source": "kineti",
@@ -784,41 +810,6 @@
       "url": "https://x.com/judahgabriel/status/2131951487135998220",
       "created_at": "2026-12-13T03:16:58.000Z",
       "media": []
-    },
-    {
-      "id": "x-2131951301445705981",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "spent the final night of hannukah with astra 6.3 searching through manuscripts from the cairo genizah, and it may have recovered the name of a medieval karaite leader by reuniting two previously unconnected fragments of a jewish letter decades ago, a reference to “the heads of the karaites” was transcribed on one fragment. the other appears to supply part of the missing text, giving us a possible reconstruction of the line: “…[missing name] and naftali, the two heads of the karaites…” which as far as i can tell is a small but previously undocumented connection so fun. happy hannukah !",
-      "url": "https://x.com/i/web/status/2131857191892066653",
-      "created_at": "2026-12-13T03:16:14.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2131508784740893156",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "\"Sorry, you're not allowed to discuss that on r/changemyview\" https://t.co/hN54kVqXdz",
-      "url": "https://x.com/i/web/status/2131390255181824253",
-      "created_at": "2026-12-11T21:57:50.000Z",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZQ4JGXXEAA5mge.jpg",
-          "alt_text": "",
-          "width": 767,
-          "height": 998,
-          "video": false
-        }
-      ]
     },
     {
       "id": "kineti-https://blog.judahgabriel.com/2026/12/some-thoughts-on-wokeness-babylon-and.html",
