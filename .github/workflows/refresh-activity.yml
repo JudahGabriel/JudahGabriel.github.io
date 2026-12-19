@@ -8,6 +8,7 @@ on:
 permissions:
   contents: write
   pages: write
+  copilot-requests: write
 
 concurrency:
   group: refresh-activity
@@ -23,9 +24,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+
+      - name: Install publisher dependencies
+        run: npm ci
 
       - name: Test activity collectors
-        run: node --test scripts/*.test.mjs
+        run: npm test
 
       - name: Queue existing Kineti activity before refreshing
         id: queue
@@ -48,6 +53,7 @@ jobs:
         if: github.ref == 'refs/heads/main' && steps.queue.outcome == 'success'
         continue-on-error: true
         env:
+          GITHUB_TOKEN: ${{ github.token }}
           BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
           BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
           BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}

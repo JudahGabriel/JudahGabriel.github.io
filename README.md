@@ -43,7 +43,7 @@ can affect the bill. Configure spending controls/credits in the X developer
 console.
 See [X pricing](https://docs.x.com/x-api/getting-started/pricing).
 
-Run regression tests with `node --test scripts/*.test.mjs`.
+Use Node.js 22.12 or later. Run `npm ci` and then `npm test` for regression tests.
 
 ## Facebook activity
 
@@ -78,8 +78,8 @@ The existing 12-hour activity workflow also publishes X and Facebook entries to
 cutoff are eligible on the first run. Publishing runs only on `main`, not on
 feature branches, and creates live posts rather than drafts.
 
-Each source entry becomes a blog post with its first nonempty line as the title
-(up to 120 characters), available feed text, images with alt text, original
+Each source entry becomes a blog post with a short AI-generated title
+(aiming for 5-8 words, at most 60 characters), available feed text, images with alt text, original
 timestamp, and a link back to the source. The `#kineti` marker is removed from the
 blog text. Facebook images use their permanent public GitHub Pages URLs; X images
 use the image URLs supplied by X. Videos and animated GIFs use their available
@@ -87,6 +87,29 @@ preview image linked to the original post, not a copied video file. Text is
 escaped before conversion to HTML; links and paragraph breaks are preserved
 where available in the feed. X's existing collector normalizes whitespace and
 limits text to 1,000 characters, so crossposting cannot restore text it omitted.
+
+### Short titles with GitHub Copilot
+
+The publisher uses the pinned Microsoft Copilot SDK and `claude-haiku-4.5` to
+summarize the source text and available image descriptions. It sends no image
+files or Blogger credentials. The model has no tools, repository context, or
+access to the publishing environment; its runtime uses an isolated temporary
+directory and a restricted environment. The full post body and media are
+unchanged. Existing published posts are not retitled.
+
+The workflow grants `copilot-requests: write` and supplies its built-in
+`GITHUB_TOKEN`, so **no additional Actions secret is needed**. Copilot access
+and usage allowance must be available to the repository owner; inference counts
+against that owner's Copilot usage. See
+[Copilot CLI in GitHub Actions](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli-in-actions).
+For local publication, also run `npm ci` and set `GITHUB_TOKEN` to a supported
+Copilot-authorized token; do not put it in a file or command-line argument.
+
+Generated titles are validated and saved in the queue before Blogger is called.
+Retries reuse the saved title instead of generating another. Failed generation
+or invalid output leaves the entry queued and fails the publishing step visibly;
+there is no fallback to the long opening sentence. Already-published entries
+and posts recovered from Blogger require no model call.
 
 ### One-time Blogger authorization
 
@@ -131,7 +154,8 @@ new entries are queued before authorization, so refresh pruning or an
 authorization failure does not lose them. Queue-only capture can also be run
 locally without credentials using `node scripts/publish-kineti.mjs --queue-only`.
 Successful entries store
-their Blogger ID, blog URL, and source URL. Posts are labelled `kineti-crosspost`;
+their Blogger ID, blog URL, source URL, and generated headline when available.
+Older publication records without headlines remain valid. Posts are labelled `kineti-crosspost`;
 the publisher checks **all pages** of live posts with that label for their
 complete original-source footer at the end of the body before inserting. Do not remove the label/footer or reset
 publication records: those are the duplicate-recovery mechanisms. X and Facebook
