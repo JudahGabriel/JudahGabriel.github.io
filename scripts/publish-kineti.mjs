@@ -2,6 +2,7 @@
 import { readFile, writeFile, rename } from "node:fs/promises";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import path from "node:path";
+import { generateHeadline, validateHeadline } from "./generate-headline.mjs";
 
 const BASELINE = Date.parse("2026-12-18T00:00:00.000Z");
 const BLOG = "https://blog.judahgabriel.com/";
@@ -60,15 +61,13 @@ function textHtml(text) {
   }).join("\n");
 }
 
-function bloggerPost(item) {
+function postContent(item) {
   if (typeof item.id !== "string" || !item.id.startsWith(`${item.source}-`) || !eligible(item)) {
     throw new Error("Invalid crosspost item.");
   }
   const url = sourceUrl(item);
   const source = item.source === "x" ? "X" : "Facebook";
   const text = item.title.replace(/#kineti/gi, "").trim();
-  const title = text.split("\n").find((line) => line.trim())?.trim().slice(0, 120) ||
-    `${source} post - ${item.created_at.slice(0, 10)}`;
   if (item.media != null && !Array.isArray(item.media)) throw new Error("Invalid crosspost media array.");
   const images = (item.media ?? []).map((image) => {
     const img = `<img src="${escapeHtml(imageUrl(image, item.source))}" alt="${escapeHtml(image.alt_text ?? "")}" width="${image.width}" height="${image.height}">`;
@@ -76,11 +75,15 @@ function bloggerPost(item) {
       ? `<p><a href="${escapeHtml(url)}">${img}</a><br><a href="${escapeHtml(url)}">Watch video on ${source}</a></p>`
       : `<p>${img}</p>`;
   });
+  return [textHtml(text), ...images,
+    `<p>Originally posted on <a href="${escapeHtml(url)}">${source}</a> on <time datetime="${escapeHtml(item.created_at)}">${escapeHtml(item.created_at)}</time>.</p>`,
+  ].join("\n");
+}
+
+function bloggerPost(item, headline) {
   return {
-    title,
-    content: [textHtml(text), ...images,
-      `<p>Originally posted on <a href="${escapeHtml(url)}">${source}</a> on <time datetime="${escapeHtml(item.created_at)}">${escapeHtml(item.created_at)}</time>.</p>`,
-    ].join("\n"),
+    title: validateHeadline(headline),
+    content: postContent(item),
     labels: [LABEL],
   };
 }
@@ -95,7 +98,8 @@ function validateState(state) {
     }
     if (entry.status !== "published") {
       if (entry.item?.id !== id) throw new Error("Mismatched queued crosspost ID.");
-      bloggerPost(entry.item);
+      postContent(entry.item);
+      if (entry.headline != null) validateHeadline(entry.headline);
     } else if (typeof entry.post_id !== "string" || !/^\d+$/.test(entry.post_id)) {
       throw new Error("Invalid published Blogger post ID.");
     }
@@ -122,7 +126,7 @@ async function queueActivity({ items, state, saveState }) {
   validateState(state);
   const candidates = items.filter(eligible);
   // Validate the complete batch before changing state or making any publishing requests.
-  candidates.forEach(bloggerPost);
+  candidates.forEach(postContent);
   let changed = false;
   for (const item of candidates) {
     if (!Object.hasOwn(state.entries, item.id)) {
@@ -133,7 +137,10 @@ async function queueActivity({ items, state, saveState }) {
   if (changed) await saveState();
 }
 
-export async function crosspostActivity({ items, state, env = process.env, request = fetch, saveState }) {
+export async function crosspostActivity({
+  items, state, env = process.env, request = fetch, saveState,
+  headlineGenerator = (item) => generateHeadline(item, { env }),
+}) {
   await queueActivity({ items, state, saveState });
   const queue = Object.values(state.entries).filter((entry) => entry.status !== "published")
     .sort((a, b) => Date.parse(a.item.created_at) - Date.parse(b.item.created_at));
@@ -219,13 +226,18 @@ export async function crosspostActivity({ items, state, env = process.env, reque
     if (entry.status === "pending") {
       throw new Error(`Crosspost ${item.id} is pending after an uncertain response; manually verify Blogger before retrying.`);
     }
+    if (!entry.headline) {
+      entry.headline = validateHeadline(await headlineGenerator(item));
+      await saveState();
+    }
+    const publication = bloggerPost(item, entry.headline);
     entry.status = "pending";
     await saveState();
     let post;
     try {
       post = await jsonRequest(`${postsUrl}?isDraft=false`, {
         method: "POST", headers: { ...headers, "Content-Type": "application/json" },
-        body: JSON.stringify(bloggerPost(item)),
+        body: JSON.stringify(publication),
       }, "Blogger publication");
       postReference(post);
     } catch (error) {
@@ -237,8 +249,8 @@ export async function crosspostActivity({ items, state, env = process.env, reque
       }
       throw new Error(`Crosspost ${item.id} has an uncertain publication result and remains pending. Verify Blogger before retrying.`);
     }
-    state.entries[item.id] = { status: "published", source_url: source, ...postReference(post) };
-    existing.push({ ...post, content: bloggerPost(item).content });
+    state.entries[item.id] = { status: "published", source_url: source, headline: entry.headline, ...postReference(post) };
+    existing.push({ ...post, content: publication.content });
     await saveState();
   }
 }

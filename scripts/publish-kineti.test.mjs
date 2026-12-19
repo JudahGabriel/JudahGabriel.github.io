@@ -6,7 +6,12 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { promisify } from "node:util";
 import { execFile } from "node:child_process";
-import { crosspostActivity } from "./publish-kineti.mjs";
+import { crosspostActivity as publishActivity } from "./publish-kineti.mjs";
+
+const crosspostActivity = (options) => publishActivity({
+  headlineGenerator: async () => "A Short Generated Blog Post Title",
+  ...options,
+});
 
 const env = {
   BLOGGER_CLIENT_ID: "test-client",
@@ -72,8 +77,9 @@ test("only X/Facebook title matches strictly after the exact baseline are publis
     state, env, request: api.request, saveState: async () => {},
   });
   assert.equal(api.posts.length, 2);
-  assert.equal(api.posts[0].title, "First");
-  assert.equal(api.posts[1].title, "A new thought");
+  assert.equal(api.posts[0].title, "A Short Generated Blog Post Title");
+  assert.ok(api.posts[0].content.includes("First"));
+  assert.ok(api.posts[1].content.includes("A new thought"));
   assert.deepEqual(Object.keys(state.entries).sort(), ["facebook-pfbid123", "x-later"]);
   assert.ok(Object.values(state.entries).every((entry) => entry.status === "published"));
 });
@@ -291,7 +297,9 @@ test("the CLI persists its queue, checkpoints before insert, and reloads publica
     const script = path.join(root, "scripts", "publish-kineti.mjs");
     const feedFile = path.join(root, "_data", "activity.json");
     const stateFile = path.join(root, "_data", "blog-publications.json");
-    await copyFile(new URL("publish-kineti.mjs", import.meta.url), script);
+    for (const name of ["publish-kineti.mjs", "generate-headline.mjs"]) {
+      await copyFile(new URL(name, import.meta.url), path.join(root, "scripts", name));
+    }
     await writeFile(feedFile, JSON.stringify({ items: [item()] }));
     await writeFile(stateFile, JSON.stringify(emptyState()));
     const childEnv = { ...process.env, BLOGGER_CLIENT_ID: "", BLOGGER_CLIENT_SECRET: "", BLOGGER_REFRESH_TOKEN: "" };
@@ -301,6 +309,9 @@ test("the CLI persists its queue, checkpoints before insert, and reloads publica
     await writeFile(stateFile, JSON.stringify(emptyState()));
     await exec(process.execPath, [script, "--queue-only"], { env: childEnv });
     assert.equal(JSON.parse(await readFile(stateFile, "utf8")).entries["x-123"].status, "queued");
+    const queued = JSON.parse(await readFile(stateFile, "utf8"));
+    queued.entries["x-123"].headline = "A Cached Headline for the CLI";
+    await writeFile(stateFile, JSON.stringify(queued));
     await writeFile(feedFile, JSON.stringify({ items: [] }));
     const network = path.join(root, "network.mjs");
     await writeFile(network, `
@@ -320,6 +331,7 @@ test("the CLI persists its queue, checkpoints before insert, and reloads publica
     const saved = JSON.parse(await readFile(stateFile, "utf8"));
     assert.equal(saved.entries["x-123"].status, "published");
     assert.equal(saved.entries["x-123"].post_id, "901");
+    assert.equal(saved.entries["x-123"].headline, "A Cached Headline for the CLI");
     await exec(process.execPath, [script], { env: childEnv });
     assert.deepEqual(JSON.parse(await readFile(stateFile, "utf8")), saved);
     await writeFile(stateFile, "{broken");
@@ -328,4 +340,62 @@ test("the CLI persists its queue, checkpoints before insert, and reloads publica
   } finally {
     await rm(root, { recursive: true, force: true });
   }
+});
+
+test("generated headlines are checkpointed before an insert and reused after a rejection", async () => {
+  const state = emptyState();
+  const snapshots = [];
+  const api = blogger({ insert: () => Response.json({ error: "Rate limited" }, { status: 429 }) });
+  let generated = 0;
+  await assert.rejects(crosspostActivity({
+    items: [item({ title: "A very long opening sentence about the Hebrew names of all eight planets #kineti" })],
+    state, env, request: api.request,
+    headlineGenerator: async () => {
+      generated++;
+      return "The Hebrew Names of the Planets";
+    },
+    saveState: async () => snapshots.push(structuredClone(state)),
+  }), /HTTP 429/);
+  assert.equal(generated, 1);
+  assert.equal(api.posts[0].title, "The Hebrew Names of the Planets");
+  assert.ok(api.posts[0].content.includes("A very long opening sentence"));
+  assert.ok(snapshots.some((snapshot) =>
+    snapshot.entries["x-123"].status === "queued" &&
+    snapshot.entries["x-123"].headline === "The Hebrew Names of the Planets"));
+  const retry = blogger();
+  await crosspostActivity({
+    items: [], state, env, request: retry.request, saveState: async () => {},
+    headlineGenerator: async () => assert.fail("A saved headline must not be regenerated"),
+  });
+  assert.equal(retry.posts[0].title, "The Hebrew Names of the Planets");
+  assert.equal(state.entries["x-123"].headline, "The Hebrew Names of the Planets");
+});
+
+test("headline failures and invalid cached titles cannot mark an entry pending or publish it", async () => {
+  for (const invalid of [false, true]) {
+    const state = emptyState();
+    if (invalid) {
+      state.entries["x-123"] = { status: "queued", item: item(), headline: "x".repeat(61) };
+    }
+    const api = blogger();
+    await assert.rejects(crosspostActivity({
+      items: [item()], state, env, request: api.request, saveState: async () => {},
+      headlineGenerator: async () => { throw new Error("Headline generation unavailable"); },
+    }), /headline/i);
+    assert.equal(state.entries["x-123"].status, "queued");
+    assert.equal(api.posts.length, 0);
+  }
+});
+
+test("remote duplicate recovery does not need a model call", async () => {
+  const api = blogger({ existing: [{
+    id: "900", url: "https://blog.judahgabriel.com/2026/12/existing.html",
+    content: '<p>Originally posted on <a href="https://x.com/judahgabriel/status/123">X</a> on <time datetime="2026-12-18T00:00:00.001Z">2026-12-18T00:00:00.001Z</time>.</p>',
+  }] });
+  const state = emptyState();
+  await crosspostActivity({
+    items: [item()], state, env, request: api.request, saveState: async () => {},
+    headlineGenerator: async () => assert.fail("Do not charge for an already-published entry"),
+  });
+  assert.equal(state.entries["x-123"].post_id, "900");
 });
