@@ -1,7 +1,80 @@
 {
-  "generated_at": "2026-12-18T19:56:36.199Z",
-  "x_since_id": "2133673655918014763",
+  "generated_at": "2026-12-19T00:08:27.198Z",
+  "x_since_id": "2134078263140155584",
   "items": [
+    {
+      "id": "x-2134078263140155584",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "TypeScript 7.1 is here! This release brings faster builds, lower memory usage, a new modular API, more powerful content mappers, experimental WebAssembly support, and more. Try it: npm install -D typescript. https://t.co/DTL0mH8XFp",
+      "url": "https://x.com/i/web/status/2134068902888108436",
+      "created_at": "2026-12-19T00:08:01.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2134045770894778860",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "i have some devastating news https://t.co/7OdvEpflHy https://t.co/nKXBlspFdW",
+      "url": "https://x.com/i/web/status/2133895933544759457",
+      "created_at": "2026-12-18T21:58:55.000Z",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ0fCj7XEAA9mvR.jpg",
+          "alt_text": "",
+          "width": 698,
+          "height": 1290,
+          "video": false
+        }
+      ]
+    },
+    {
+      "id": "github-24014733664",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-18T20:04:19.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6749 in",
+      "title": "Error creating Google Play package",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6749#issuecomment-7851925532"
+    },
+    {
+      "id": "x-2134016063218295031",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "My anti-Docker Desktop manifesto 🐳❌ https://t.co/QgP7p0cpjZ",
+      "url": "https://x.com/i/web/status/2133699956888494491",
+      "created_at": "2026-12-18T20:00:52.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2134015915566178704",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "The Gates of Hell will not prevail. Even if the burnt our church the did not kill our faith Psalm 121 https://t.co/XTEds6wUjg",
+      "url": "https://x.com/i/web/status/2133519100005732589",
+      "created_at": "2026-12-18T20:00:17.000Z",
+      "media": []
+    },
     {
       "id": "github-23996815040",
       "source": "github",
@@ -58,7 +131,7 @@
       "action": "Posted on",
       "context": "Facebook",
       "context_url": "https://www.facebook.com/judahgabriel/",
-      "title": "In English, the planets are named after Greco-Roman gods. Hebrew doesn't follow suit! I like the Hebrew names better. #kineti",
+      "title": "In English, the planets are named after Greco-Roman gods. Hebrew doesn't follow suit! I like the Hebrew names better.",
       "media": [
         {
           "url": "/assets/facebook/10164255742588003-1.jpg",
@@ -470,18 +543,6 @@
       "url": "https://github.com/pwa-builder/PWABuilder/pull/6689#pullrequestreview-6380485915"
     },
     {
-      "id": "github-23742101214",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-16T21:10:58.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6686 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6686#pullrequestreview-6380484888"
-    },
-    {
       "id": "github-30411941686",
       "source": "github",
       "context": "pwa-builder/PWABuilder",
@@ -746,58 +807,6 @@
           "video": false
         }
       ]
-    },
-    {
-      "id": "x-2131499308482712048",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Post",
-      "action": "Posted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "AI is not intelligent, argues philosopher Ed Feser, citing the late John Searle's Chinese Room thought experiment. I'm a technologist working for big tech, I wholeheartedly agree. It's important to understand this reality before \"AI rights\" become a thing. https://t.co/M8wJcPg3wC",
-      "url": "https://x.com/judahgabriel/status/2131499308482712048",
-      "created_at": "2026-12-11T21:20:11.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2131471934563213641",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Update: Temulun Togochog is no longer enrolled at the University of Michigan. https://t.co/5QvzTpaJjp",
-      "url": "https://x.com/i/web/status/2130810025916715470",
-      "created_at": "2026-12-11T19:31:24.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2131464834466390228",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "The problem with communism is that it always sounds wonderful to people who have never had to live under it. https://t.co/Zh3tmC3WhD",
-      "url": "https://x.com/i/web/status/2130972024705315280",
-      "created_at": "2026-12-11T19:03:11.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2131461654919696663",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Jesus was Jewish. If you want to play the \"what if\" game then play it right. \"What if Jesus was born today in Bethlehem\" he wouldn't be. He would not be born in Bethlehem because Jews are not allowed to live in Bethlehem at this current moment in time. If he somehow was born in Bethlehem you would call him a settler. This is not to disparage anyone, especially not Palestinians, but I am so sick and tired of hearing the same thing over and over. If you want to deny Jesus is Jewish and go \"The Jews would treat him horribly\" then honestly what is the difference between you and the Europeans who committed pogroms against Jews near Easter time because \"The Jews killed Jesus\"? https://t.co/xq1Io1mEdh",
-      "url": "https://x.com/i/web/status/2131146952775541110",
-      "created_at": "2026-12-11T18:50:33.000Z",
-      "media": []
     },
     {
       "id": "kineti-https://blog.judahgabriel.com/2026/12/some-thoughts-on-wokeness-babylon-and.html",
