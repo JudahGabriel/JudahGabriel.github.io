@@ -29,10 +29,10 @@ description: Judah Gabriel Himango — principal software engineer. Recent publi
       <div class="activity-body">
         <p class="activity-text">
           {{ item.action | escape }}
-          <a href="{{ item.context_url | escape }}">{{ item.context | escape }}</a>
+          {{ item.context | escape }}
         </p>
         {%- if item.title %}
-        <p class="activity-title">{% if item.url %}<a href="{{ item.url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</p>
+        <p class="activity-title">{{ item.title | escape }}</p>
         {%- endif %}
         {%- if item.source == "x" or item.source == "facebook" %}
         {%- if item.media and item.media.size > 0 %}
