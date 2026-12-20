@@ -1,7 +1,46 @@
 {
-  "generated_at": "2026-12-19T17:09:39.630Z",
-  "x_since_id": "2134118847255085125",
+  "generated_at": "2026-12-20T05:12:49.640Z",
+  "x_since_id": "2134506087550439583",
   "items": [
+    {
+      "id": "x-2134506087550439583",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "One of the things I will miss about working at Microsoft is the massive opportunity to rewrite the last 30 years of software used by😅. Legacy be damned! https://t.co/ReWkkZ6QV0",
+      "url": "https://x.com/i/web/status/2134430127358709977",
+      "created_at": "2026-12-20T04:28:03.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2134496714866516194",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "World's best employers, 2026. 1. 🇺🇸 Microsoft 2. 🇺🇸 Delta Air Lines 3. 🇨🇦 Shopify 4. 🇺🇸 Costco 5. 🇺🇸 Nvidia 6. 🇺🇸 Adobe 7. 🇺🇸 Apple 8. 🇯🇵 Sony 9. 🇺🇸 Alphabet 10. 🇩🇰 Lego (Forbes)",
+      "url": "https://x.com/i/web/status/2134415690383950240",
+      "created_at": "2026-12-20T03:50:48.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2134472184857083917",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "As a Sam Harris fangirl for almost 2 decades, nobody makes this point more clearly than he does. Israel is just held at a completely different ethical standard and these “free Palestine” idiots just don’t seem to understand this https://t.co/fwejHRJXds",
+      "url": "https://x.com/i/web/status/2134264984242954447",
+      "created_at": "2026-12-20T02:13:20.000Z",
+      "media": []
+    },
     {
       "id": "x-2134118847255085125",
       "source": "x",
@@ -27,6 +66,18 @@
       "url": "https://x.com/i/web/status/2133642782275235963",
       "created_at": "2026-12-19T02:48:19.000Z",
       "media": []
+    },
+    {
+      "id": "github-30706842478",
+      "source": "github",
+      "context": "JudahGabriel/JudahGabriel.github.io",
+      "context_url": "https://github.com/JudahGabriel/JudahGabriel.github.io",
+      "created_at": "2026-12-19T00:58:31.000Z",
+      "kind": "push",
+      "label": "Pushed",
+      "action": "Pushed commits to main in",
+      "title": null,
+      "url": "https://github.com/JudahGabriel/JudahGabriel.github.io/compare/8b574d0dcc18...2ed94db49d50"
     },
     {
       "id": "kineti-https://blog.judahgabriel.com/2026/12/in-english-planets-are-named-after.html",
@@ -136,6 +187,18 @@
       "url": "https://x.com/i/web/status/2133519100005732589",
       "created_at": "2026-12-18T20:00:17.000Z",
       "media": []
+    },
+    {
+      "id": "github-30670474371",
+      "source": "github",
+      "context": "JudahGabriel/JudahGabriel.github.io",
+      "context_url": "https://github.com/JudahGabriel/JudahGabriel.github.io",
+      "created_at": "2026-12-18T19:58:09.000Z",
+      "kind": "push",
+      "label": "Pushed",
+      "action": "Pushed commits to main in",
+      "title": null,
+      "url": "https://github.com/JudahGabriel/JudahGabriel.github.io/compare/275ca02dc156...04e5c181d619"
     },
     {
       "id": "github-23996815040",
@@ -509,18 +572,6 @@
       "media": []
     },
     {
-      "id": "github-23746338669",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-16T21:49:48.000Z",
-      "kind": "pull-request",
-      "label": "Pull request",
-      "action": "Merged pull request #6740 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6740"
-    },
-    {
       "id": "github-30376468815",
       "source": "github",
       "context": "pwa-builder/PWABuilder",
@@ -567,18 +618,6 @@
       "action": "Pushed commits to dependabot/npm_and_yarn/components/pwa-install/multi-3cb964c8a2 in",
       "title": null,
       "url": "https://github.com/pwa-builder/PWABuilder/compare/5270616d3db0...8fc88daeda3f"
-    },
-    {
-      "id": "github-23742678864",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-16T21:16:05.000Z",
-      "kind": "pull-request",
-      "label": "Pull request",
-      "action": "Opened pull request #6740 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6740"
     },
     {
       "id": "github-30411941686",
@@ -770,45 +809,6 @@
       "title": "I spoke too late. The revolution is already here! **New AI tool makes thousands of medieval Hebrew manuscripts searchable for first time.** \"The database comprises more than 1 million page images and 300 million words in Hebrew, Aramaic and Judeo-Arabic. The project’s organizers say they have identified more than 4,000 distinct texts, including approximately 1,000 substantial works that have never been published. They cover subjects ranging from science and philosophy to mysticism, biblical commentary, grammar and Jewish law.\" https://t.co/JwKpcWxGih",
       "url": "https://x.com/i/web/status/2132520308993134701",
       "created_at": "2026-12-15T02:32:32.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2132003876551397866",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "the question marks are hilarious https://t.co/UOgthAlHUu",
-      "url": "https://x.com/i/web/status/2131788541847916569",
-      "created_at": "2026-12-13T06:45:09.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2131996841969598667",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Post",
-      "action": "Posted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Actual courage https://t.co/VNzTBcb2tS",
-      "url": "https://x.com/judahgabriel/status/2131996841969598667",
-      "created_at": "2026-12-13T06:17:12.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2131951487135998220",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Post",
-      "action": "Posted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "\"Down with the Jews...errr... I mean Zionists!\" https://t.co/cQNDqZXCJl",
-      "url": "https://x.com/judahgabriel/status/2131951487135998220",
-      "created_at": "2026-12-13T03:16:58.000Z",
       "media": []
     },
     {
