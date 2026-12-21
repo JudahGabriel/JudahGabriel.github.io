@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-21T05:49:31.269Z",
+  "generated_at": "2026-12-21T15:23:35.324Z",
   "x_since_id": "2134531669717831876",
   "items": [
+    {
+      "id": "facebook-pfbid08nPDa4RW16cFunr2NNhfu3NMhpkLK9UzWkGkWBC1prrkPYB9gnhh11Y1BRcLRebel",
+      "source": "facebook",
+      "kind": "facebook",
+      "label": "Facebook post",
+      "action": "Posted on",
+      "context": "Facebook",
+      "context_url": "https://www.facebook.com/judahgabriel/",
+      "title": "Keira: \"Want to hear a story about Old Silk Neck?\"\nMe: \"Who's Old Silk Neck?\"\nKeira: \"The guy who brings presents on Christmas.\"\nMe: \"Oh. You mean Old Saint Nick.\"",
+      "media": [
+        {
+          "url": "/assets/facebook/10164269556123003-1.jpg",
+          "width": 526,
+          "height": 823,
+          "alt_text": "A smiling child in a light blue top standing indoors."
+        }
+      ],
+      "url": "https://www.facebook.com/judahgabriel/posts/pfbid08nPDa4RW16cFunr2NNhfu3NMhpkLK9UzWkGkWBC1prrkPYB9gnhh11Y1BRcLRebel",
+      "created_at": "2026-12-20T16:58:00.000Z"
+    },
     {
       "id": "x-2134531669717831876",
       "source": "x",
@@ -14,6 +34,68 @@
       "url": "https://x.com/i/web/status/2134460922139914625",
       "created_at": "2026-12-20T06:09:42.000Z",
       "media": []
+    },
+    {
+      "id": "facebook-pfbid02J5zM6z2foaw5hsqWhKBmQrqz5L4AsVt7KqPPYzBGZFK43QrwSs9vFacqZTyXRDH1l",
+      "source": "facebook",
+      "kind": "facebook",
+      "label": "Facebook post",
+      "action": "Posted on",
+      "context": "Facebook",
+      "context_url": "https://www.facebook.com/judahgabriel/",
+      "title": "Bahama baby. I want to go back...\n\nChillin' in the Bahamas!",
+      "media": [
+        {
+          "url": "/assets/facebook/10155393410553003-1.jpg",
+          "width": 590,
+          "height": 443,
+          "alt_text": "A man in a sunhat and sunglasses holding a baby beneath a beach umbrella."
+        },
+        {
+          "url": "/assets/facebook/10155393410558003-1.jpg",
+          "width": 590,
+          "height": 443,
+          "alt_text": "A close-up of a man in sunglasses holding a baby in a pink floral outfit."
+        },
+        {
+          "url": "/assets/facebook/10155393410608003-1.jpg",
+          "width": 590,
+          "height": 443,
+          "alt_text": "A man in a sunhat looking at a baby beneath a thatched beach umbrella."
+        },
+        {
+          "url": "/assets/facebook/10155393410603003-1.jpg",
+          "width": 590,
+          "height": 443,
+          "alt_text": "A smiling man and a baby relaxing beneath beach umbrellas in the sunshine."
+        },
+        {
+          "url": "/assets/facebook/10155393410753003-1.jpg",
+          "width": 590,
+          "height": 443,
+          "alt_text": "A baby in a pink floral outfit sitting on a lap beside a swimming pool."
+        },
+        {
+          "url": "/assets/facebook/10155393410833003-1.jpg",
+          "width": 720,
+          "height": 960,
+          "alt_text": "A man playfully buried up to his neck in beach sand while someone holds a camera nearby."
+        },
+        {
+          "url": "/assets/facebook/10155393410843003-1.jpg",
+          "width": 720,
+          "height": 960,
+          "alt_text": "Another view of a man buried in the sand, with shadows crossing the beach."
+        },
+        {
+          "url": "/assets/facebook/10155393410893003-1.jpg",
+          "width": 720,
+          "height": 960,
+          "alt_text": "A man in a checked shirt holding a baby wearing a pink headband indoors."
+        }
+      ],
+      "url": "https://www.facebook.com/judahgabriel/posts/pfbid02J5zM6z2foaw5hsqWhKBmQrqz5L4AsVt7KqPPYzBGZFK43QrwSs9vFacqZTyXRDH1l",
+      "created_at": "2026-12-20T04:30:00.000Z"
     },
     {
       "id": "x-2134506087550439583",
@@ -91,6 +173,26 @@
       "action": "Pushed commits to user/judahgabriel/fix-android-status-polling in",
       "title": null,
       "url": "https://github.com/pwa-builder/PWABuilder/compare/56ad6450988d...52f4269053bc"
+    },
+    {
+      "id": "facebook-pfbid0igpYv4YLPLiXhUBUtqbJVJR5bnrAHgDkqZcftMJDACuYpCVr5wCRmCFNLv4x16S1l",
+      "source": "facebook",
+      "kind": "facebook",
+      "label": "Facebook post",
+      "action": "Posted on",
+      "context": "Facebook",
+      "context_url": "https://www.facebook.com/judahgabriel/",
+      "title": "My Messianic upbringing has prepared me for this 😆 #kineti",
+      "media": [
+        {
+          "url": "/assets/facebook/10164261009863003-1.jpg",
+          "width": 519,
+          "height": 720,
+          "alt_text": "A screenshot of the Duolingo Hebrew course showing Section 4, Unit 14: Talk about festivals."
+        }
+      ],
+      "url": "https://www.facebook.com/judahgabriel/posts/pfbid0igpYv4YLPLiXhUBUtqbJVJR5bnrAHgDkqZcftMJDACuYpCVr5wCRmCFNLv4x16S1l",
+      "created_at": "2026-12-19T01:48:00.000Z"
     },
     {
       "id": "github-30774218287",
