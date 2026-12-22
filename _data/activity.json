@@ -1,7 +1,54 @@
 {
-  "generated_at": "2026-12-21T21:07:34.037Z",
-  "x_since_id": "2134531669717831876",
+  "generated_at": "2026-12-22T06:49:02.739Z",
+  "x_since_id": "2135216209377542424",
   "items": [
+    {
+      "id": "x-2135216209377542424",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "https://t.co/Nn1n9XjSc8",
+      "url": "https://x.com/i/web/status/2135049293719314807",
+      "created_at": "2026-12-22T03:29:49.000Z",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaE4BFsWYAAHwIC.jpg",
+          "alt_text": "",
+          "width": 1206,
+          "height": 1914,
+          "video": false
+        }
+      ]
+    },
+    {
+      "id": "x-2135205912881336404",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Post",
+      "action": "Posted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "My 9 year old also just received 2 shares today. I appreciate the generosity of Michael Dell and Elon Musk. https://t.co/4D8LHZhb3W",
+      "url": "https://x.com/judahgabriel/status/2135205912881336404",
+      "created_at": "2026-12-22T02:48:54.000Z",
+      "media": []
+    },
+    {
+      "id": "kineti-https://blog.judahgabriel.com/2026/12/my-messianic-upbringing-prepared-me-for.html",
+      "source": "kineti",
+      "kind": "blog",
+      "label": "Blog post",
+      "action": "New post on",
+      "context": "Kineti L'Tziyon",
+      "context_url": "https://blog.judahgabriel.com/",
+      "title": "My messianic upbringing prepared me for Hebrew",
+      "url": "https://blog.judahgabriel.com/2026/12/my-messianic-upbringing-prepared-me-for.html",
+      "created_at": "2026-12-21T21:07:42.000Z"
+    },
     {
       "id": "github-24302379583",
       "source": "github",
@@ -99,6 +146,18 @@
       "url": "https://github.com/pwa-builder/PWABuilder/pull/6762"
     },
     {
+      "id": "github-30904680950",
+      "source": "github",
+      "context": "JudahGabriel/JudahGabriel.github.io",
+      "context_url": "https://github.com/JudahGabriel/JudahGabriel.github.io",
+      "created_at": "2026-12-21T15:30:33.000Z",
+      "kind": "push",
+      "label": "Pushed",
+      "action": "Pushed commits to main in",
+      "title": null,
+      "url": "https://github.com/JudahGabriel/JudahGabriel.github.io/compare/661291fb4a6a...bca70bc1d4c1"
+    },
+    {
       "id": "github-24271120109",
       "source": "github",
       "context": "pwa-builder/PWABuilder",
@@ -145,6 +204,18 @@
       "action": "Commented on issue #6755 in",
       "title": "Error creating Google Play package",
       "url": "https://github.com/pwa-builder/PWABuilder/issues/6755#issuecomment-7917145043"
+    },
+    {
+      "id": "github-30901566185",
+      "source": "github",
+      "context": "JudahGabriel/JudahGabriel.github.io",
+      "context_url": "https://github.com/JudahGabriel/JudahGabriel.github.io",
+      "created_at": "2026-12-21T15:24:22.000Z",
+      "kind": "push",
+      "label": "Pushed",
+      "action": "Pushed commits to main in",
+      "title": null,
+      "url": "https://github.com/JudahGabriel/JudahGabriel.github.io/compare/5e5843376512...661291fb4a6a"
     },
     {
       "id": "github-24269679468",
@@ -612,30 +683,6 @@
       "created_at": "2026-12-18T05:24:00.000Z"
     },
     {
-      "id": "github-23918829390",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-18T02:55:23.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on issue #6744 in",
-      "title": "[BUG] Windows (Microsoft Store) package generation fails for all sites: \"Failed to fetch\" on /msix/generatezip",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6744#issuecomment-7828563681"
-    },
-    {
-      "id": "github-30524689793",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-17T23:45:59.000Z",
-      "kind": "push",
-      "label": "Pushed",
-      "action": "Pushed commits to user/judahgabriel/fix-android-status-polling in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/compare/e9010fb6c740...56ad6450988d"
-    },
-    {
       "id": "x-2133673655918014763",
       "source": "x",
       "kind": "x",
@@ -888,32 +935,6 @@
       "media": []
     },
     {
-      "id": "x-2132881175341609203",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Post",
-      "action": "Posted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Computing is getting very close to Star Trek levels. OpenAI's Skydive is wildly impressive. https://t.co/M3rqCSGu0N",
-      "url": "https://x.com/judahgabriel/status/2132881175341609203",
-      "created_at": "2026-12-15T16:51:13.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2132683240523907102",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "The Babylon Bee is excited to officially welcome its new Editor-in-Chief: former Israeli Prime Minister Benjamin Netanyahu. https://t.co/GPN9s9w5jw",
-      "url": "https://x.com/i/web/status/2132634244673347685",
-      "created_at": "2026-12-15T03:44:42.000Z",
-      "media": []
-    },
-    {
       "id": "kineti-https://blog.judahgabriel.com/2026/12/some-thoughts-on-wokeness-babylon-and.html",
       "source": "kineti",
       "kind": "blog",
@@ -948,18 +969,6 @@
       "title": "Many Christian beliefs about Jesus aren't Jewishly heretical",
       "url": "https://blog.judahgabriel.com/2026/11/many-christian-beliefs-about-jesus.html",
       "created_at": "2026-11-11T19:37:42.000Z"
-    },
-    {
-      "id": "kineti-https://blog.judahgabriel.com/2026/11/some-thoughts-on-americas-mid-term.html",
-      "source": "kineti",
-      "kind": "blog",
-      "label": "Blog post",
-      "action": "New post on",
-      "context": "Kineti L'Tziyon",
-      "context_url": "https://blog.judahgabriel.com/",
-      "title": "Some Thoughts on America's Mid-Term Elections by Aaron Hecht",
-      "url": "https://blog.judahgabriel.com/2026/11/some-thoughts-on-americas-mid-term.html",
-      "created_at": "2026-11-04T18:23:59.000Z"
     },
     {
       "id": "debuggerdotbreak-https://debuggerdotbreak.judahgabriel.com/2026/09/24/the-end-of-programming-by-hand/",
