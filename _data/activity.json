@@ -1,7 +1,90 @@
 {
-  "generated_at": "2026-12-23T19:04:37.551Z",
-  "x_since_id": "2135216209377542424",
+  "generated_at": "2026-12-24T06:17:20.406Z",
+  "x_since_id": "2135871192850665533",
   "items": [
+    {
+      "id": "github-24685846941",
+      "source": "github",
+      "context": "JudahGabriel/Chavah",
+      "context_url": "https://github.com/JudahGabriel/Chavah",
+      "created_at": "2026-12-24T05:00:06.000Z",
+      "kind": "pull-request",
+      "label": "Pull request",
+      "action": "Merged pull request #158 in",
+      "title": null,
+      "url": "https://github.com/JudahGabriel/Chavah/pull/158"
+    },
+    {
+      "id": "github-24685370680",
+      "source": "github",
+      "context": "JudahGabriel/Chavah",
+      "context_url": "https://github.com/JudahGabriel/Chavah",
+      "created_at": "2026-12-24T04:54:37.000Z",
+      "kind": "pull-request",
+      "label": "Pull request",
+      "action": "Opened pull request #158 in",
+      "title": null,
+      "url": "https://github.com/JudahGabriel/Chavah/pull/158"
+    },
+    {
+      "id": "x-2135871192850665533",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "oops! That must be very awkward. https://t.co/MzCSJhXP5S",
+      "url": "https://x.com/i/web/status/2135831994886160512",
+      "created_at": "2026-12-23T22:52:29.000Z",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaP_2wLWIAAidUh.jpg",
+          "alt_text": "",
+          "width": 2293,
+          "height": 1499,
+          "video": false
+        }
+      ]
+    },
+    {
+      "id": "x-2135870881801150629",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "Bret Weinstein was raised in a secular Jewish home. As an evolutionary biologist, he sees Christianity as having evolved from Judaism, and he's come to believe the New Testament is \"an update, not a sequel.\" Its values, he tells Father Mike Schmitz, \"resonate for me. I think they're the right values.\" Father Mike answers with the Christian idea that the New Testament is hidden in the Old and the Old is fulfilled in the New. He argues that humanity had to learn justice, \"an eye for an eye,\" before it could understand mercy. From there they get into Moses' laws for war, the Sermon on the Mount, and why Bret worries the world hasn't fully accepted the update.",
+      "url": "https://x.com/i/web/status/2135493424124145923",
+      "created_at": "2026-12-23T22:51:15.000Z",
+      "media": []
+    },
+    {
+      "id": "github-24632065216",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-23T20:02:39.000Z",
+      "kind": "issue",
+      "label": "Issue",
+      "action": "Closed issue #6727 in",
+      "title": "[BUG] Failed to fetch",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6727"
+    },
+    {
+      "id": "github-24632066153",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-23T20:02:38.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6727 in",
+      "title": "[BUG] Failed to fetch",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6727#issuecomment-8006931811"
+    },
     {
       "id": "github-24613512495",
       "source": "github",
@@ -494,54 +577,6 @@
       "title": "My messianic upbringing prepared me for Hebrew",
       "url": "https://blog.judahgabriel.com/2026/12/my-messianic-upbringing-prepared-me-for.html",
       "created_at": "2026-12-21T21:07:42.000Z"
-    },
-    {
-      "id": "github-24302379970",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-21T20:03:24.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on issue #6764 in",
-      "title": "Windows MSIX packaging fails due to CORS preflight error Copiar",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6764#issuecomment-7924875466"
-    },
-    {
-      "id": "github-24302379935",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-21T20:03:24.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on issue #6727 in",
-      "title": "[BUG] Failed to fetch",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6727#issuecomment-7924875488"
-    },
-    {
-      "id": "github-30904680950",
-      "source": "github",
-      "context": "JudahGabriel/JudahGabriel.github.io",
-      "context_url": "https://github.com/JudahGabriel/JudahGabriel.github.io",
-      "created_at": "2026-12-21T15:30:33.000Z",
-      "kind": "push",
-      "label": "Pushed",
-      "action": "Pushed commits to main in",
-      "title": null,
-      "url": "https://github.com/JudahGabriel/JudahGabriel.github.io/compare/661291fb4a6a...bca70bc1d4c1"
-    },
-    {
-      "id": "github-30901566185",
-      "source": "github",
-      "context": "JudahGabriel/JudahGabriel.github.io",
-      "context_url": "https://github.com/JudahGabriel/JudahGabriel.github.io",
-      "created_at": "2026-12-21T15:24:22.000Z",
-      "kind": "push",
-      "label": "Pushed",
-      "action": "Pushed commits to main in",
-      "title": null,
-      "url": "https://github.com/JudahGabriel/JudahGabriel.github.io/compare/5e5843376512...661291fb4a6a"
     },
     {
       "id": "facebook-pfbid08nPDa4RW16cFunr2NNhfu3NMhpkLK9UzWkGkWBC1prrkPYB9gnhh11Y1BRcLRebel",
@@ -1040,32 +1075,6 @@
       "title": "I am convinced that while Christianity and Judaism eventually became distinct religions, this was never the original intent of the Apostles. Their vision was to bring Jew and Gentile together under the Messiah, worshiping the God of Israel. Over time, however, as the Church established its own identity, it increasingly detached itself from its Jewish roots, developing its own tradition and practices that departed from its original Jewish foundation. Meanwhile, following the destruction of the Temple, Judaism reorganized around Rabbinic authority and increasingly rejected the Christian movement, which was becoming increasingly hostile toward the Jewish people. And so, two distinct religions emerged. But I believe this division was never the original intent, nor will it be the reality when the Messiah returns. Come quickly, Lord!",
       "url": "https://x.com/i/web/status/2132897297126113476",
       "created_at": "2026-12-16T18:17:40.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2133261175530123591",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Post",
-      "action": "Posted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "I've worked with Rudy for the last 7 years at Microsoft. He has vision, cuts through corporate bullshit, he works harder than anyone I've met in my 25 years in tech. He'll be missed. https://t.co/PYcOrQ9zaV",
-      "url": "https://x.com/judahgabriel/status/2133261175530123591",
-      "created_at": "2026-12-16T18:01:12.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2133260453774344296",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Sad day. For context, Rudy was probably one of the few Windows Phone developers in the early days who genuinely cared about design and app quality. Microsoft later hired him to help strengthen the ecosystem, and he eventually took responsibility for the Windows Store 🫡 https://t.co/bYy62W1e0r",
-      "url": "https://x.com/i/web/status/2132878256185499819",
-      "created_at": "2026-12-16T17:58:20.000Z",
       "media": []
     },
     {
