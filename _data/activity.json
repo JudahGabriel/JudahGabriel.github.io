@@ -1,7 +1,106 @@
 {
-  "generated_at": "2026-12-25T06:17:59.794Z",
-  "x_since_id": "2136209927811338751",
+  "generated_at": "2026-12-25T18:46:21.805Z",
+  "x_since_id": "2136378271009018093",
   "items": [
+    {
+      "id": "github-24875560070",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-25T17:04:23.000Z",
+      "kind": "issue",
+      "label": "Issue",
+      "action": "Closed issue #4886 in",
+      "title": "[BUG] Messenger app on Windows does not start if last profile used with Edge is different from profile used when installing the PWA",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/4886"
+    },
+    {
+      "id": "github-24875558953",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-25T17:04:21.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #4886 in",
+      "title": "[BUG] Messenger app on Windows does not start if last profile used with Edge is different from profile used when installing the PWA",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/4886#issuecomment-8071815650"
+    },
+    {
+      "id": "github-24875506797",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-25T17:03:40.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6785 in",
+      "title": "[BUG]",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6785#issuecomment-8071801941"
+    },
+    {
+      "id": "github-24875505210",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-25T17:03:39.000Z",
+      "kind": "comment",
+      "label": "Comment",
+      "action": "Commented on issue #6786 in",
+      "title": "TWA shows address bar, Android shows 0 verified links, but assetlinks.json and Play Console both say verified",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6786#issuecomment-8071801459"
+    },
+    {
+      "id": "github-24867298923",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-25T15:14:25.000Z",
+      "kind": "review",
+      "label": "Review",
+      "action": "Reviewed pull request #6784 in",
+      "title": null,
+      "url": "https://github.com/pwa-builder/PWABuilder/pull/6784#pullrequestreview-6508639431"
+    },
+    {
+      "id": "x-2136378271009018093",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "Hospitals, orphanages, the printing press, reflecting telescopes, electric batteries, electric motors, mechanical calculators, the telegraph, mechanical reapers, stirling engines, and induction coils. Do you want more? https://t.co/S2cGOKnOYb",
+      "url": "https://x.com/i/web/status/2136294982608900334",
+      "created_at": "2026-12-25T08:27:26.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2136351745840476450",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "Definitely not AGI but Skydive and the new category it represents for HCI (Human Computer Interaction) is the biggest single computer improvement since the mouse. Give me this on a local private model and it'll make computing easier for everyone. https://t.co/HW2qTnGsGZ",
+      "url": "https://x.com/i/web/status/2136216926452068580",
+      "created_at": "2026-12-25T06:42:02.000Z",
+      "media": []
+    },
+    {
+      "id": "x-2136351052928799142",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Repost",
+      "action": "Reposted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "The Christian story is the most powerful story. Nothing comes close. Christianity doesn't have to try. It is powerful because it is true.",
+      "url": "https://x.com/i/web/status/2136143922363588896",
+      "created_at": "2026-12-25T06:39:17.000Z",
+      "media": []
+    },
     {
       "id": "x-2136209927811338751",
       "source": "x",
@@ -467,30 +566,6 @@
       "url": "https://github.com/pwa-builder/PWABuilder/pull/6754#pullrequestreview-6481894431"
     },
     {
-      "id": "github-24595370409",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-23T15:16:31.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6765 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6765#pullrequestreview-6481893991"
-    },
-    {
-      "id": "github-24595362108",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-23T15:16:28.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6773 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6773#pullrequestreview-6481893003"
-    },
-    {
       "id": "kineti-https://blog.judahgabriel.com/2026/12/some-thoughts-on-deception-by-aaron.html",
       "source": "kineti",
       "kind": "blog",
@@ -501,42 +576,6 @@
       "title": "Some Thoughts on Deception by Aaron Hecht",
       "url": "https://blog.judahgabriel.com/2026/12/some-thoughts-on-deception-by-aaron.html",
       "created_at": "2026-12-23T10:33:55.000Z"
-    },
-    {
-      "id": "github-24506203459",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-23T02:05:37.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on issue #6759 in",
-      "title": "Android package (TWA) crashes on launch: \"Component class R.u does not exist\"",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6759#issuecomment-7975863065"
-    },
-    {
-      "id": "github-24506154936",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-23T02:05:10.000Z",
-      "kind": "issue",
-      "label": "Issue",
-      "action": "Closed issue #6752 in",
-      "title": "[BUG] Windows (Microsoft Store) packaging down again: /msix/generatezip stuck on App Service warm-up (202/409, X-AppInit-WarmingUp)",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6752"
-    },
-    {
-      "id": "github-24506154900",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-23T02:05:08.000Z",
-      "kind": "comment",
-      "label": "Comment",
-      "action": "Commented on issue #6769 in",
-      "title": "[BUG] Error Creating PWA for Microsoft Store",
-      "url": "https://github.com/pwa-builder/PWABuilder/issues/6769#issuecomment-7975850870"
     },
     {
       "id": "facebook-pfbid0rWhUipVtNNwaRRWZjA9CoCJihw5ptu2GKrhqGaTRJrY4ffxehjjo8bU15U9Fqyfal",
@@ -1152,45 +1191,6 @@
       "title": "Feels about right to me. 2026 was the year I stopped sculpting code by hand. Around summer this year, I began to trust the agents to write better code than I could, even though I've been doing that since I was a teen. https://t.co/8ML66VmM7D",
       "url": "https://x.com/judahgabriel/status/2133273402437931144",
       "created_at": "2026-12-16T18:49:48.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2133269959887503541",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "I used AI to piece together 3000 Dead Sea Scroll fragments, matching torn edges and checking if the Hebrew lined up • 2,875 photos • 4.1M possible pairs • 56.9M placement tests • 960 experimental 20 piece reconstructions Its in a library here - check it out https://t.co/bcIgHkVCPg",
-      "url": "https://x.com/i/web/status/2132927937594712276",
-      "created_at": "2026-12-16T18:36:07.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2133269655225819407",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Post",
-      "action": "Posted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Jews wrote amazing bangers such as \"White Christmas\" and \"The New Testament\". https://t.co/yfvuul2M4O",
-      "url": "https://x.com/judahgabriel/status/2133269655225819407",
-      "created_at": "2026-12-16T18:34:54.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2133267300635856950",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Repost",
-      "action": "Reposted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Windows Sandbox is awesome but I really want multiple instances. That's why I build a little tool that gives me throwaway VMs, ready in seconds, with CLI + MCP support. It's been a huge multiplier for me. https://t.co/HDVfEuTbK4 vmlab new vm1 vmlab new vm2 vmlab rm --all https://t.co/0doA81KErg",
-      "url": "https://x.com/i/web/status/2133261045158531214",
-      "created_at": "2026-12-16T18:25:33.000Z",
       "media": []
     },
     {
