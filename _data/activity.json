@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-25T18:46:21.805Z",
-  "x_since_id": "2136378271009018093",
+  "generated_at": "2026-12-26T06:05:11.747Z",
+  "x_since_id": "2136688996558516612",
   "items": [
+    {
+      "id": "x-2136688996558516612",
+      "source": "x",
+      "kind": "x",
+      "label": "X · Post",
+      "action": "Posted on",
+      "context": "X",
+      "context_url": "https://x.com/judahgabriel",
+      "title": "Windows printer sharing is an absolute and total clusterfsk. Throw it all away and start over.",
+      "url": "https://x.com/judahgabriel/status/2136688996558516612",
+      "created_at": "2026-12-26T05:02:09.000Z",
+      "media": []
+    },
+    {
+      "id": "github-24888445935",
+      "source": "github",
+      "context": "pwa-builder/PWABuilder",
+      "context_url": "https://github.com/pwa-builder/PWABuilder",
+      "created_at": "2026-12-25T20:04:17.000Z",
+      "kind": "issue",
+      "label": "Issue",
+      "action": "Closed issue #6786 in",
+      "title": "TWA shows address bar, Android shows 0 verified links, but assetlinks.json and Play Console both say verified",
+      "url": "https://github.com/pwa-builder/PWABuilder/issues/6786"
+    },
     {
       "id": "github-24875560070",
       "source": "github",
@@ -552,18 +577,6 @@
       "action": "Reviewed pull request #6751 in",
       "title": null,
       "url": "https://github.com/pwa-builder/PWABuilder/pull/6751#pullrequestreview-6481894988"
-    },
-    {
-      "id": "github-24595374553",
-      "source": "github",
-      "context": "pwa-builder/PWABuilder",
-      "context_url": "https://github.com/pwa-builder/PWABuilder",
-      "created_at": "2026-12-23T15:16:33.000Z",
-      "kind": "review",
-      "label": "Review",
-      "action": "Reviewed pull request #6754 in",
-      "title": null,
-      "url": "https://github.com/pwa-builder/PWABuilder/pull/6754#pullrequestreview-6481894431"
     },
     {
       "id": "kineti-https://blog.judahgabriel.com/2026/12/some-thoughts-on-deception-by-aaron.html",
@@ -1178,19 +1191,6 @@
       "title": "Temporal is now supported in all three major browsers 🎉 Here's the full backstory... https://t.co/23g9e03Pap https://t.co/Nl1akhsE98",
       "url": "https://x.com/i/web/status/2132940680762933364",
       "created_at": "2026-12-16T18:53:23.000Z",
-      "media": []
-    },
-    {
-      "id": "x-2133273402437931144",
-      "source": "x",
-      "kind": "x",
-      "label": "X · Post",
-      "action": "Posted on",
-      "context": "X",
-      "context_url": "https://x.com/judahgabriel",
-      "title": "Feels about right to me. 2026 was the year I stopped sculpting code by hand. Around summer this year, I began to trust the agents to write better code than I could, even though I've been doing that since I was a teen. https://t.co/8ML66VmM7D",
-      "url": "https://x.com/judahgabriel/status/2133273402437931144",
-      "created_at": "2026-12-16T18:49:48.000Z",
       "media": []
     },
     {
